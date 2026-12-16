@@ -8,7 +8,7 @@ Top1 will have  10 points, top2 - 9 points, top3 - 8 points and so on
 
 This system is by no mean perfect, I'm open to proposal for improvements.
 
-**Last update: 2026-12-16T00:08:48Z**
+**Last update: 2026-12-16T15:14:15Z**
 
 # Player Rankings Changes
 
@@ -56,8 +56,8 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   30 | IzNoGoD          |    162 | [4 5 3 2 2 1 3 2 2 0] | no change |
 |   31 | brian.           |    141 | [0 0 2 4 6 4 4 4 5 3] | no change |
 |   32 | AnaNa$           |    138 | [0 1 2 2 4 5 3 8 4 6] | no change |
-|   33 | linox            |    120 | [0 0 0 1 0 6 8 10 6 9] | no change |
-|   34 | ShepZ            |    120 | [3 4 3 3 0 1 1 0 0 0] | no change |
+|   33 | ShepZ            |    120 | [3 4 3 3 0 1 1 0 0 0] | no change |
+|   34 | linox            |    120 | [0 0 0 1 0 6 8 10 6 9] | no change |
 |   35 | pitterer         |    113 | [1 0 2 1 3 1 4 8 5 7] | no change |
 |   36 | shondofan69      |    100 | [1 5 3 0 1 1 2 0 1 0] | no change |
 |   37 | Doctor.          |     98 | [0 1 3 4 2 2 3 1 0 0] | no change |
@@ -78,163 +78,163 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   52 | busko            |     36 | [0 0 1 2 0 1 1 1 0 2] | no change |
 |   53 | visio            |     35 | [0 0 0 1 1 3 1 1 0 0] | no change |
 |   54 | Kadel            |     33 | [0 0 0 1 2 0 1 1 2 3] | no change |
-|   55 | nendecrew TOPinka. |     31 | [0 0 0 0 1 2 1 2 1 3] | no change |
-|   56 | Titan.           |     31 | [0 0 0 1 0 3 1 1 1 0] | no change |
+|   55 | Titan.           |     31 | [0 0 0 1 0 3 1 1 1 0] | no change |
+|   56 | nendecrew TOPinka. |     31 | [0 0 0 0 1 2 1 2 1 3] | no change |
 |   57 | AranyparasztDeres |     29 | [0 0 0 0 3 1 1 0 1 0] | no change |
 |   58 | Matyizom         |     27 | [0 0 0 0 3 0 1 1 0 2] | no change |
 |   59 | Blade / Blade    |     26 | [0 0 0 1 1 0 0 1 4 2] | no change |
-|   60 | bob              |    25 ->    26 | [0 0 1 1 0 0 1 1 1 2] | score increased |
-|   61 | Victima          |     25 | [0 0 0 1 2 0 1 0 1 0] | no change |
-|   62 | calum            |     25 | [0 1 0 0 1 0 1 1 1 1] | no change |
+|   60 | bob              |     26 | [0 0 1 1 0 0 1 1 1 2] | no change |
+|   61 | calum            |     25 | [0 1 0 0 1 0 1 1 1 1] | no change |
+|   62 | Victima          |     25 | [0 0 0 1 2 0 1 0 1 0] | no change |
 |   63 | un88x            |     24 | [0 0 0 0 0 1 1 2 4 1] | no change |
 |   64 | ikuminusz        |     23 | [0 0 1 0 0 0 3 1 0 0] | no change |
 |   65 | Khemotoksz       |     22 | [0 0 0 0 0 0 2 3 2 1] | no change |
 |   66 | ratemap 0        |     21 | [0 0 1 0 0 1 1 0 1 2] | no change |
 |   67 | aids             |     21 | [0 1 0 0 1 0 0 1 1 1] | no change |
-|   68 | Jump4LifeBaSeM   |     19 | [0 0 1 0 1 0 0 0 2 1] | no change |
-|   69 | Rob              |     19 | [0 0 1 0 0 0 1 2 0 1] | no change |
-|   70 | UnReal.SmokerZ/Stona |     19 | [0 0 1 1 0 0 1 0 0 0] | no change |
+|   68 | UnReal.SmokerZ/Stona |     19 | [0 0 1 1 0 0 1 0 0 0] | no change |
+|   69 | Jump4LifeBaSeM   |     19 | [0 0 1 0 1 0 0 0 2 1] | no change |
+|   70 | Rob              |     19 | [0 0 1 0 0 0 1 2 0 1] | no change |
 |   71 | AmBB...          |     19 | [0 0 1 0 0 1 0 1 1 1] | no change |
-|   72 | Faker:D&&1       |     18 | [0 0 0 0 1 1 1 1 0 0] | no change |
-|   73 | tadaimav2        |     18 | [0 0 0 0 1 0 3 0 0 0] | no change |
+|   72 | tadaimav2        |     18 | [0 0 0 0 1 0 3 0 0 0] | no change |
+|   73 | Faker:D&&1       |     18 | [0 0 0 0 1 1 1 1 0 0] | no change |
 |   74 | fLY              |     17 | [0 0 0 1 1 0 1 0 0 0] | no change |
-|   75 | kubislav23       |     16 | [1 0 0 0 1 0 0 0 0 0] | no change |
+|   75 | &39;,&39; QrwAx &39;, |     16 | [0 0 2 0 0 0 0 0 0 0] | no change |
 |   76 | UnReal.JumperZ/Floater |     16 | [0 0 0 1 0 0 0 1 2 2] | no change |
-|   77 | &39;,&39; QrwAx &39;, |     16 | [0 0 2 0 0 0 0 0 0 0] | no change |
-|   78 | Shawn of the Dead |     15 | [0 0 0 0 0 1 1 1 1 1] | no change |
-|   79 | .neverborn xZZZon |     15 | [0 0 0 1 0 0 2 0 0 0] | no change |
-|   80 | TheCrazyWolf     |     15 | [0 1 0 0 1 0 0 0 0 0] | no change |
-|   81 | stym             |     14 | [0 0 0 1 1 0 0 0 0 1] | no change |
-|   82 | ReD              |     14 | [0 0 0 0 0 1 1 0 0 5] | no change |
-|   83 | Lukasz           |     13 | [0 0 0 0 0 1 2 0 0 0] | no change |
-|   84 | Kun              |     13 | [0 0 0 0 0 1 0 2 1 0] | no change |
+|   77 | kubislav23       |     16 | [1 0 0 0 1 0 0 0 0 0] | no change |
+|   78 | .neverborn xZZZon |     15 | [0 0 0 1 0 0 2 0 0 0] | no change |
+|   79 | TheCrazyWolf     |     15 | [0 1 0 0 1 0 0 0 0 0] | no change |
+|   80 | Shawn of the Dead |     15 | [0 0 0 0 0 1 1 1 1 1] | no change |
+|   81 | ReD              |     14 | [0 0 0 0 0 1 1 0 0 5] | no change |
+|   82 | stym             |     14 | [0 0 0 1 1 0 0 0 0 1] | no change |
+|   83 | Kun              |     13 | [0 0 0 0 0 1 0 2 1 0] | no change |
+|   84 | Lukasz           |     13 | [0 0 0 0 0 1 2 0 0 0] | no change |
 |   85 | probably kubi    |     12 | [0 1 0 0 0 0 0 1 0 0] | no change |
 |   86 | o l i m a n t    |     11 | [0 0 1 0 0 0 0 1 0 0] | no change |
-|   87 | TheproOne        |     11 | [0 0 0 1 0 0 1 0 0 0] | no change |
-|   88 | FoXy             |     11 | [0 0 0 0 1 1 0 0 0 0] | no change |
-|   89 | Fox              |      9 | [0 0 0 0 0 1 1 0 0 0] | no change |
-|   90 | Peter33          |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|   91 | Lina&39;         |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|   92 | shadY            |      9 | [0 0 1 0 0 0 0 0 0 1] | no change |
+|   87 | FoXy             |     11 | [0 0 0 0 1 1 0 0 0 0] | no change |
+|   88 | TheproOne        |     11 | [0 0 0 1 0 0 1 0 0 0] | no change |
+|   89 | shadY            |      9 | [0 0 1 0 0 0 0 0 0 1] | no change |
+|   90 | Lina&39;         |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|   91 | Fox              |      9 | [0 0 0 0 0 1 1 0 0 0] | no change |
+|   92 | ^0MaGGoT         |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
 |   93 | foliasok  dpx    |      9 | [0 0 0 0 0 0 1 1 1 0] | no change |
-|   94 | ^0MaGGoT         |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|   94 | Peter33          |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
 |   95 | Nexoo            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
 |   96 | R E K S I O?     |      8 | [0 0 0 0 1 0 0 0 0 2] | no change |
 |   97 | War Eagle        |      8 | [0 0 0 0 0 1 0 0 1 1] | no change |
-|   98 | Deto             |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
-|   99 | Dutchie          |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
-|  100 | lazlo            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  101 | pkm4st3r         |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
-|  102 | 0x041E           |      7 | [0 0 0 0 0 0 1 0 1 1] | no change |
-|  103 | , B a $ O o O :  |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
-|  104 | Salem            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  105 | &39;Gemini       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  106 | ApLo             |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|   98 | Dutchie          |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
+|   99 | Deto             |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
+|  100 | Salem            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  101 | ApLo             |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  102 | pkm4st3r         |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
+|  103 | 0x041E           |      7 | [0 0 0 0 0 0 1 0 1 1] | no change |
+|  104 | , B a $ O o O :  |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  105 | lazlo            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  106 | &39;Gemini       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
 |  107 | Sly4561          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  108 | Pares928         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  109 | idiot2482nade:   |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
-|  110 | ^4               |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  108 | ^4               |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  109 | Pares928         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  110 | ScBumba          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
 |  111 | modesty          |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
-|  112 | ScBumba          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  113 | daskorun         |      5 | [0 0 0 0 0 0 1 0 0 1] | no change |
-|  114 | SutaSanyi        |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  115 | ^                |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  116 | ocsedbuzi        |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  117 | Nergy.=          |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  112 | idiot2482nade:   |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
+|  113 | ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  114 | TyFun            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  115 | BooK of RA       |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  116 | ^                |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  117 | ocsedbuzi        |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
 |  118 | Weston           |      5 | [0 0 0 0 0 0 1 0 0 1] | no change |
-|  119 | BooK of RA       |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  119 | SutaSanyi        |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
 |  120 | JUMLACKYPER      |      5 | [0 0 0 0 0 0 0 1 1 0] | no change |
-|  121 | TyFun            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  122 | ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  123 | Banana           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  124 |    GAMEBOY?      |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  125 | rybax            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  126 | Kisfiu           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  127 | wawd x dezzii    |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  128 | skuby            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  129 | xpict            |     5 ->     4 | [0 0 0 0 0 0 0 0 1 2] | score decreased |
+|  121 | daskorun         |      5 | [0 0 0 0 0 0 1 0 0 1] | no change |
+|  122 | Banana           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  123 | Nergy.=          |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  124 | skuby            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  125 |    GAMEBOY?      |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  126 | wawd x dezzii    |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  127 | xpict            |      4 | [0 0 0 0 0 0 0 0 1 2] | no change |
+|  128 | Kisfiu           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  129 | rybax            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
 |  130 | MerliN           |      4 | [0 0 0 0 0 0 0 0 2 0] | no change |
-|  131 | JumpStylelordK   |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  132 | oli              |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  133 | UnReal.JumperZ/Cheri |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  134 | powerstims       |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  131 | Fury             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  132 | UnReal.JumperZ/Cheri |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  133 | mouSe            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  134 | JumpStylelordK   |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
 |  135 | Smiles.Peace     |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  136 | Ace7             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  137 | Blutus           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  138 | feelthepower  TOMBRADY |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  139 | mouSe            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  136 | Blutus           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  137 | Jason            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  138 | kciD giB oS evaH I |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  139 | feelthepower  TOMBRADY |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
 |  140 | TvK              |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  141 | kciD giB oS evaH I |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  142 | Black Sheep      |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  143 | Jason            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  144 | Fury             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  145 | ntech            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  146 | squezzy.         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  147 | Jump4LifePall    |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  148 | xX1Xx            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  149 | n1kjs            |      2 | [0 0 0 0 0 0 0 0 0 2] | no change |
-|  150 | UnnamedPlayer    |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  151 | JHFan504         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  152 | washed up        |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  153 | Panda            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  141 | Black Sheep      |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  142 | powerstims       |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  143 | oli              |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  144 | Ace7             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  145 | n1kjs            |      2 | [0 0 0 0 0 0 0 0 0 2] | no change |
+|  146 | MilkaaTHEgOd     |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  147 | xX1Xx            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  148 | Panda            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  149 | squezzy.         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  150 | washed up        |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  151 | ntech            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  152 | JHFan504         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  153 | Jump4LifePall    |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
 |  154 | Mikro            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  155 | MilkaaTHEgOd     |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  156 | oup^^            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  157 | oli//Mr.PfFfFfFf |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  158 | krilnik          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  159 | Colt.45          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  155 | UnnamedPlayer    |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  156 | oli//Mr.PfFfFfFf |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  157 | Colt.45          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  158 | MC ISTI          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  159 | krilnik          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
 |  160 | EpMate           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  161 | MC ISTI          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  162 | MyGoodMistake    |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  163 | EpSandro         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  164 | Arak             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  165 | Xerox:           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  161 | MyGoodMistake    |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  162 | Xerox:           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  163 | Arak             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  164 | oup^^            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  165 | EpSandro         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
 
 
 ## FPS Category: 250
 | Rank | Player Name |     Score    | Tops 1 - 10 | Trend          |
 |------|----------------|------------|-----------|------------------|
-|    1 | foliasok  dpx    |  2489 ->  2494 | [122 52 29 32 15 21 18 19 8 10] | score increased |
+|    1 | foliasok  dpx    |  2494 ->  2495 | [122 52 29 32 15 21 18 19 9 9] | score increased |
 |    2 |   BlackmaN       |   2159 | [24 49 61 57 39 26 29 19 22 10] | no change |
-|    3 | oup^^            |   2139 | [61 27 24 43 43 31 44 40 29 26] | no change |
-|    4 | foliasok  kev    |  2134 ->  2133 | [2 81 65 46 44 21 20 20 11 11] | score decreased |
+|    3 | oup^^            |  2139 ->  2138 | [61 27 24 43 43 31 44 40 28 27] | score decreased |
+|    4 | foliasok  kev    |   2133 | [2 81 65 46 44 21 20 20 11 11] | no change |
 |    5 | wormtongue       |   2132 | [56 58 51 34 25 20 18 21 7 5] | no change |
 |    6 | ntech            |   1817 | [40 34 41 37 35 28 19 13 22 15] | no change |
-|    7 | UnaRkW           |  1220 ->  1219 | [36 24 15 16 18 27 23 15 11 9] | score decreased |
+|    7 | UnaRkW           |   1219 | [36 24 15 16 18 27 23 15 11 9] | no change |
 |    8 | wulf             |   1219 | [21 32 22 27 30 14 14 7 10 9] | no change |
 |    9 | Unknown          |    999 | [60 23 8 3 6 3 7 4 5 6] | no change |
 |   10 | UnReal.JumperZ/claay |    955 | [28 25 17 14 18 10 6 4 9 4] | no change |
-|   11 | AranyparasztDeres |   808 ->   811 | [3 11 14 20 18 21 15 30 19 29] | score increased |
+|   11 | AranyparasztDeres |    811 | [3 11 14 20 18 21 15 30 19 29] | no change |
 |   12 | maci             |    770 | [41 12 8 7 5 10 6 6 6 5] | no change |
-|   13 | wazzi            |   765 ->   763 | [20 14 7 15 12 16 11 10 16 18] | score decreased |
-|   14 | drawax           |   763 ->   762 | [6 9 17 12 21 28 11 17 15 10] | score decreased |
+|   13 | wazzi            |    763 | [20 14 7 15 12 16 11 10 16 18] | no change |
+|   14 | drawax           |    762 | [6 9 17 12 21 28 11 17 15 10] | no change |
 |   15 | Roien            |    684 | [12 22 16 10 12 5 6 9 7 6] | no change |
 |   16 | team  GBK.       |    653 | [4 4 10 11 12 25 20 24 25 21] | no change |
 |   17 | Mousinged x spurii |    544 | [0 3 15 12 12 15 20 13 9 29] | no change |
 |   18 | Moamal           |    507 | [10 10 10 9 8 12 6 6 6 12] | no change |
 |   19 | UnReal.JumperZ/Cheri |    501 | [3 2 14 11 17 10 15 10 5 12] | no change |
-|   20 | daskorun         |    438 | [0 7 13 11 11 11 9 9 2 6] | no change |
+|   20 | daskorun         |   438 ->   441 | [0 7 13 11 11 11 9 10 2 6] | score increased |
 |   21 | Jump4Lifedcoy.   |    423 | [13 9 6 11 5 5 6 2 1 0] | no change |
 |   22 | neverlucky       |    406 | [0 4 9 8 8 14 14 12 12 8] | no change |
 |   23 | A v en1 g8e9r    |    361 | [5 6 10 9 7 3 6 6 6 3] | no change |
 |   24 | Nexoo            |    340 | [1 2 3 8 11 12 11 7 13 15] | no change |
-|   25 | a7x.             |   328 ->   327 | [0 2 6 7 7 9 8 13 19 16] | score decreased |
+|   25 | a7x.             |    327 | [0 2 6 7 7 9 8 13 19 16] | no change |
 |   26 | Kadel            |    326 | [2 3 9 7 6 10 10 4 8 4] | no change |
-|   27 | Nergy.=          |    303 | [1 6 3 7 3 11 6 13 10 10] | no change |
-|   28 | trx              |   290 ->   289 | [3 3 3 5 3 7 10 11 16 15] | score decreased |
+|   27 | Nergy.=          |   303 ->   302 | [1 6 3 7 3 11 6 13 10 9] | score decreased |
+|   28 | trx              |    289 | [3 3 3 5 3 7 10 11 16 15] | no change |
 |   29 | blaadje/bl444jde/bjd/blade |    269 | [5 10 2 2 6 5 3 3 7 3] | no change |
 |   30 | UnReal.JumperZ/Gr3y |    206 | [0 3 1 2 4 16 4 3 10 8] | no change |
 |   31 | ^0MaGGoT         |    198 | [2 5 3 4 4 2 1 7 10 2] | no change |
-|   32 | Mousinged x freax. |    193 | [0 1 1 3 5 6 10 5 15 10] | no change |
+|   32 | Mousinged x freax. |   193 ->   192 | [0 1 1 3 5 6 10 4 16 10] | score decreased |
 |   33 | shondofan69      |    191 | [7 3 6 1 2 3 0 3 1 1] | no change |
 |   34 | Shinji           |    170 | [2 4 3 2 6 3 2 3 4 0] | no change |
 |   35 | ^ImmortalJumpers.dRiO |    161 | [1 1 3 3 3 1 6 9 7 9] | no change |
 |   36 | Kun              |    150 | [0 0 0 2 3 5 9 11 10 4] | no change |
-|   37 | ^ImmortalJumpers.Muki |   148 ->   147 | [0 3 4 3 3 5 3 1 4 1] | score decreased |
+|   37 | ^ImmortalJumpers.Muki |    147 | [0 3 4 3 3 5 3 1 4 1] | no change |
 |   38 | &39;,&39; QrwAx &39;, |    146 | [0 1 3 4 2 5 5 6 3 4] | no change |
 |   39 | Szoldzser        |    105 | [1 1 0 1 3 2 5 4 5 9] | no change |
-|   40 | Mikro            |    102 | [0 1 0 3 3 2 3 4 8 4] | no change |
-|   41 |    GAMEBOY?      |    102 | [0 3 1 2 3 2 4 2 1 1] | no change |
+|   40 |    GAMEBOY?      |    102 | [0 3 1 2 3 2 4 2 1 1] | no change |
+|   41 | Mikro            |    102 | [0 1 0 3 3 2 3 4 8 4] | no change |
 |   42 | ^proTotype.      |    101 | [0 3 1 1 2 0 5 4 6 3] | no change |
 |   43 | stym             |     94 | [0 2 2 2 2 2 2 1 5 3] | no change |
 |   44 | , B a $ O o O :  |     84 | [0 0 0 3 7 1 0 3 2 3] | no change |
@@ -244,24 +244,24 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   48 | szivar           |     71 | [0 0 0 0 1 1 5 7 5 9] | no change |
 |   49 | ShepZ            |     68 | [4 3 0 0 0 0 0 0 0 1] | no change |
 |   50 | SutaSanyi        |     67 | [1 0 2 0 2 1 3 2 2 2] | no change |
-|   51 | UnReal.JumperZ/Diggy |     66 | [1 0 2 2 1 2 2 0 0 2] | no change |
-|   52 | Riser?           |     66 | [0 2 2 0 1 2 3 0 1 2] | no change |
+|   51 | Riser?           |     66 | [0 2 2 0 1 2 3 0 1 2] | no change |
+|   52 | UnReal.JumperZ/Diggy |     66 | [1 0 2 2 1 2 2 0 0 2] | no change |
 |   53 | Phylo            |     64 | [0 1 3 0 2 0 1 1 4 4] | no change |
 |   54 | UnReal.JumperZ/Trela |     63 | [0 1 3 2 1 0 2 0 0 2] | no change |
 |   55 | Twetty           |     63 | [1 0 1 2 1 2 1 2 2 1] | no change |
-|   56 | Mousinged x wengi? |     61 | [0 0 1 2 0 2 4 2 1 5] | no change |
-|   57 | brian.           |     61 | [0 1 0 2 1 2 3 2 1 2] | no change |
+|   56 | brian.           |     61 | [0 1 0 2 1 2 3 2 1 2] | no change |
+|   57 | Mousinged x wengi? |     61 | [0 0 1 2 0 2 4 2 1 5] | no change |
 |   58 | UnReal.JumperZ/picajzl |     58 | [1 1 0 2 1 2 1 1 1 0] | no change |
 |   59 | Pares928         |     55 | [0 1 1 1 4 0 1 1 0 0] | no change |
-|   60 | Duck             |     54 | [0 1 2 1 1 0 1 3 1 1] | no change |
+|   60 | Duck             |    54 ->    53 | [0 1 2 1 1 0 1 3 0 2] | score decreased |
 |   61 | sintax           |     52 | [1 0 1 0 3 0 1 3 0 3] | no change |
 |   62 | Bagolybaszok piton |     51 | [0 0 0 0 3 1 3 2 2 6] | no change |
 |   63 | enzo.            |     48 | [0 0 2 2 1 0 1 2 1 0] | no change |
-|   64 | unarkw alt       |     45 | [0 3 1 0 0 1 0 1 1 0] | no change |
-|   65 | WINSTON          |     45 | [0 0 1 3 2 0 0 0 2 0] | no change |
-|   66 | joinTka          |     44 | [0 0 0 1 0 3 2 3 0 5] | no change |
+|   64 | WINSTON          |     45 | [0 0 1 3 2 0 0 0 2 0] | no change |
+|   65 | unarkw alt       |     45 | [0 3 1 0 0 1 0 1 1 0] | no change |
+|   66 | nendecrew Baket. |     44 | [1 0 1 0 0 1 1 3 3 2] | no change |
 |   67 | unkno soldja     |     44 | [0 1 0 1 0 1 3 1 3 2] | no change |
-|   68 | nendecrew Baket. |     44 | [1 0 1 0 0 1 1 3 3 2] | no change |
+|   68 | joinTka          |     44 | [0 0 0 1 0 3 2 3 0 5] | no change |
 |   69 | Zawwar.          |     43 | [0 0 1 1 0 0 2 6 0 2] | no change |
 |   70 | Seez             |     43 | [0 1 1 1 1 2 0 1 0 0] | no change |
 |   71 | WEAREJUMPERS chaotic |     40 | [0 0 1 0 0 0 4 2 2 6] | no change |
@@ -271,188 +271,187 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   75 | AnaNa$           |     34 | [1 0 0 1 1 0 1 2 0 1] | no change |
 |   76 | Hornet           |     33 | [0 0 0 0 1 1 4 1 0 3] | no change |
 |   77 | peter33          |     31 | [0 0 0 0 0 1 3 2 3 2] | no change |
-|   78 | Farek bacsi      |     31 | [0 0 1 1 1 1 0 1 1 0] | no change |
-|   79 | Waar             |     31 | [0 0 1 1 0 1 0 2 1 3] | no change |
+|   78 | Waar             |     31 | [0 0 1 1 0 1 0 2 1 3] | no change |
+|   79 | Farek bacsi      |     31 | [0 0 1 1 1 1 0 1 1 0] | no change |
 |   80 | szocska          |     29 | [0 0 0 1 0 1 2 2 1 1] | no change |
-|   81 | MilkaaTHEgOd     |    29 ->    28 | [0 0 0 1 1 1 0 2 1 2] | score decreased |
-|   82 | TEAM TANVALD VOUSACdeSade |     28 | [0 0 1 0 0 0 2 3 1 1] | no change |
+|   81 | TEAM TANVALD VOUSACdeSade |     28 | [0 0 1 0 0 0 2 3 1 1] | no change |
+|   82 | MilkaaTHEgOd     |     28 | [0 0 0 1 1 1 0 2 1 2] | no change |
 |   83 | tadaimav2        |     28 | [0 0 0 1 1 3 0 0 0 0] | no change |
-|   84 | JHFan145         |  - ->     27 |  [0 0 0 1 2 1 0 1 0 0] | new in top      |
-|   85 | Szabi            |     26 | [0 0 0 1 0 0 2 2 2 1] | no change |
-|   86 | ^ImmortalJumpers.Greg |     26 | [0 1 0 1 0 1 1 0 0 1] | no change |
-|   87 | loXe             |     26 | [0 0 0 0 2 1 1 1 1 0] | no change |
-|   88 | MusTa            |     26 | [0 1 0 1 0 1 1 0 0 1] | no change |
-|   89 | JHFan604         |     26 | [0 2 1 0 0 0 0 0 0 0] | no change |
+|   84 | JHFan145         |     27 | [0 0 0 1 2 1 0 1 0 0] | no change |
+|   85 | MusTa            |     26 | [0 1 0 1 0 1 1 0 0 1] | no change |
+|   86 | JHFan604         |     26 | [0 2 1 0 0 0 0 0 0 0] | no change |
+|   87 | Szabi            |     26 | [0 0 0 1 0 0 2 2 2 1] | no change |
+|   88 | loXe             |     26 | [0 0 0 0 2 1 1 1 1 0] | no change |
+|   89 | ^ImmortalJumpers.Greg |     26 | [0 1 0 1 0 1 1 0 0 1] | no change |
 |   90 | fLY              |     26 | [0 1 0 1 0 2 0 0 0 0] | no change |
-|   91 | War Eagle        |    26 ->    25 | [0 0 0 0 2 0 2 1 1 0] | score decreased |
-|   92 | Heim             |     24 | [0 1 0 1 0 0 1 0 2 0] | no change |
-|   93 | squezzy.         |     24 | [0 0 0 0 1 1 2 1 0 2] | no change |
+|   91 | War Eagle        |     25 | [0 0 0 0 2 0 2 1 1 0] | no change |
+|   92 | squezzy.         |     24 | [0 0 0 0 1 1 2 1 0 2] | no change |
+|   93 | Heim             |     24 | [0 1 0 1 0 0 1 0 2 0] | no change |
 |   94 | eddist           |     22 | [0 1 0 1 1 0 0 0 0 0] | no change |
 |   95 | IYS ownex        |     21 | [0 1 1 0 0 0 0 1 0 1] | no change |
 |   96 | kLeiN            |     21 | [0 0 1 0 0 1 1 1 0 1] | no change |
-|   97 | este van         |     20 | [0 0 0 0 1 1 1 0 2 1] | no change |
-|   98 | AranyparasztLeves |     20 | [0 0 0 2 0 0 1 0 1 0] | no change |
+|   97 | AranyparasztLeves |     20 | [0 0 0 2 0 0 1 0 1 0] | no change |
+|   98 | este van         |     20 | [0 0 0 0 1 1 1 0 2 1] | no change |
 |   99 | IzNoGoD          |     19 | [1 1 0 0 0 0 0 0 0 0] | no change |
-|  100 | Pauli            |     18 | [1 0 1 0 0 0 0 0 0 0] | no change |
-|  101 | Trickshot        |     18 | [1 0 1 0 0 0 0 0 0 0] | no change |
-|  102 | Vas^kluks        |     17 | [0 0 1 0 0 0 0 2 1 1] | no change |
-|  103 | Sly4561          |     17 | [1 0 0 0 0 1 0 0 1 0] | no change |
-|  104 | TheCrazyWolf     |     16 | [0 1 0 1 0 0 0 0 0 0] | no change |
-|  105 | Kawabunga        |     16 | [0 0 0 1 0 1 0 0 1 2] | no change |
-|  106 | linox            |     16 | [0 0 0 0 0 0 4 0 0 0] | no change |
-|  107 | NoVasaur$        |     16 | [0 1 0 0 0 1 0 0 1 0] | no change |
+|  100 | Trickshot        |     18 | [1 0 1 0 0 0 0 0 0 0] | no change |
+|  101 | Pauli            |     18 | [1 0 1 0 0 0 0 0 0 0] | no change |
+|  102 | Sly4561          |     17 | [1 0 0 0 0 1 0 0 1 0] | no change |
+|  103 | Vas^kluks        |     17 | [0 0 1 0 0 0 0 2 1 1] | no change |
+|  104 | Kawabunga        |     16 | [0 0 0 1 0 1 0 0 1 2] | no change |
+|  105 | NoVasaur$        |     16 | [0 1 0 0 0 1 0 0 1 0] | no change |
+|  106 | TheCrazyWolf     |     16 | [0 1 0 1 0 0 0 0 0 0] | no change |
+|  107 | linox            |     16 | [0 0 0 0 0 0 4 0 0 0] | no change |
 |  108 | loq              |     14 | [0 0 1 0 0 1 0 0 0 1] | no change |
 |  109 | aids             |     13 | [0 0 0 1 1 0 0 0 0 0] | no change |
 |  110 | Vori             |     12 | [0 0 1 0 0 0 0 1 0 1] | no change |
 |  111 | TEA5URED :: dandy |     12 | [0 0 1 0 0 0 1 0 0 0] | no change |
-|  112 | Jump4LifeBaSeM   |     11 | [0 0 1 0 0 0 0 1 0 0] | no change |
-|  113 | titus            |     11 | [0 0 0 0 1 1 0 0 0 0] | no change |
+|  112 | un1ty eZ1O..     |     11 | [0 0 1 0 0 0 0 1 0 0] | no change |
+|  113 | Jump4LifeBaSeM   |     11 | [0 0 1 0 0 0 0 1 0 0] | no change |
 |  114 | wawd x dezzii    |     11 | [0 0 0 1 0 0 1 0 0 0] | no change |
-|  115 | Fox              |     11 | [0 0 0 0 0 1 0 0 3 0] | no change |
-|  116 | ^0s P i k e      |     11 | [0 0 0 0 0 2 0 0 0 1] | no change |
-|  117 | cod 2            |     11 | [0 0 0 0 0 1 0 0 3 0] | no change |
-|  118 | un1ty eZ1O..     |     11 | [0 0 1 0 0 0 0 1 0 0] | no change |
-|  119 | ikuminusz        |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|  120 | Kryptah          |     10 | [0 0 1 0 0 0 0 0 1 0] | no change |
-|  121 | probably kubi    |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|  122 | ocsedbuzi        |     10 | [0 0 0 1 0 0 0 1 0 0] | no change |
-|  123 | lynz             |     10 | [0 0 1 0 0 0 0 0 1 0] | no change |
-|  124 | Smiles.Peace     |     10 | [0 0 0 0 0 2 0 0 0 0] | no change |
-|  125 | Danny            |     10 | [0 0 0 1 0 0 0 0 1 1] | no change |
-|  126 | kjhax            |     10 | [0 0 0 1 0 0 0 1 0 0] | no change |
-|  127 | fuller           |      9 | [0 0 0 0 0 0 0 2 1 1] | no change |
-|  128 | Domper           |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  129 | Laung.&&1        |      9 | [0 0 0 0 0 0 0 1 2 2] | no change |
-|  130 | Rob              |      9 | [0 0 0 0 1 0 0 0 1 1] | no change |
-|  131 | Leon             |      9 | [0 0 0 0 1 0 0 1 0 0] | no change |
-|  132 | HaRdJuMpZoLi     |      9 | [0 0 1 0 0 0 0 0 0 1] | no change |
+|  115 | titus            |     11 | [0 0 0 0 1 1 0 0 0 0] | no change |
+|  116 | Fox              |     11 | [0 0 0 0 0 1 0 0 3 0] | no change |
+|  117 | ^0s P i k e      |     11 | [0 0 0 0 0 2 0 0 0 1] | no change |
+|  118 | cod 2            |     11 | [0 0 0 0 0 1 0 0 3 0] | no change |
+|  119 | Smiles.Peace     |     10 | [0 0 0 0 0 2 0 0 0 0] | no change |
+|  120 | lynz             |     10 | [0 0 1 0 0 0 0 0 1 0] | no change |
+|  121 | ocsedbuzi        |     10 | [0 0 0 1 0 0 0 1 0 0] | no change |
+|  122 | probably kubi    |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
+|  123 | Kryptah          |     10 | [0 0 1 0 0 0 0 0 1 0] | no change |
+|  124 | kjhax            |     10 | [0 0 0 1 0 0 0 1 0 0] | no change |
+|  125 | ikuminusz        |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
+|  126 | Danny            |     10 | [0 0 0 1 0 0 0 0 1 1] | no change |
+|  127 | Domper           |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  128 | Laung.&&1        |      9 | [0 0 0 0 0 0 0 1 2 2] | no change |
+|  129 | Rob              |      9 | [0 0 0 0 1 0 0 0 1 1] | no change |
+|  130 | Leon             |      9 | [0 0 0 0 1 0 0 1 0 0] | no change |
+|  131 | HaRdJuMpZoLi     |      9 | [0 0 1 0 0 0 0 0 0 1] | no change |
+|  132 | fuller           |      9 | [0 0 0 0 0 0 0 2 1 1] | no change |
 |  133 | pitterer         |      9 | [0 0 0 1 0 0 0 0 1 0] | no change |
-|  134 | Haxer            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  134 | 20Reflexxx:D     |      8 | [0 0 0 1 0 0 0 0 0 1] | no change |
 |  135 | Touch p a d e rtoxXxic |      8 | [0 0 0 0 0 1 0 0 1 1] | no change |
-|  136 | Legend Dwizor.   |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  136 | aweqecko         |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
 |  137 | bandika          |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  138 | Fixer            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  139 | itsLoevve        |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  140 | ^4               |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  141 | woxxi            |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
-|  142 | spd              |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  143 | .vari            |      8 | [0 0 0 0 0 0 1 0 1 2] | no change |
-|  144 | enzo             |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  145 | idiot2482nade:   |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  146 | 20Reflexxx:D     |      8 | [0 0 0 1 0 0 0 0 0 1] | no change |
-|  147 | aweqecko         |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
-|  148 | WONDERFUL artis  |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  149 | Martin           |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  150 | Solar Beam       |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
-|  151 | DupStep12        |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  152 | Great Shot       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  153 | Ready            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  154 | Avengers         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  155 | mobydick         |      7 | [0 0 0 0 0 0 0 1 2 0] | no change |
-|  156 | Estoy aprendiendo espanol |      7 | [0 0 0 0 0 1 0 0 0 2] | no change |
+|  138 | itsLoevve        |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  139 | .vari            |      8 | [0 0 0 0 0 0 1 0 1 2] | no change |
+|  140 | woxxi            |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
+|  141 | spd              |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  142 | Legend Dwizor.   |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  143 | enzo             |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  144 | Haxer            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  145 | WONDERFUL artis  |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  146 | Fixer            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  147 | ^4               |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  148 | idiot2482nade:   |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  149 | Great Shot       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  150 | Martin           |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  151 | Ready            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  152 | Solar Beam       |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  153 | mobydick         |      7 | [0 0 0 0 0 0 0 1 2 0] | no change |
+|  154 | DupStep12        |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  155 | Estoy aprendiendo espanol |      7 | [0 0 0 0 0 1 0 0 0 2] | no change |
+|  156 | Avengers         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
 |  157 | grab             |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  158 | db               |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
-|  159 | coco             |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  160 | LnA purrp        |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  158 | JoKeR            |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  159 | Poe              |      6 | [0 0 0 0 0 0 1 0 0 2] | no change |
+|  160 | hAmi             |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
 |  161 |  CareKajze       |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  162 | V1P3RRR          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  163 | JoKeR            |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  164 | jeno             |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
-|  165 | Lain             |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
-|  166 | hAmi             |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
-|  167 | Poe              |      6 | [0 0 0 0 0 0 1 0 0 2] | no change |
-|  168 | bob              |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  169 | daGaara          |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  170 | r1xye$$          |      5 | [0 0 0 0 0 0 1 0 0 1] | no change |
-|  171 | gustavson        |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  172 | Anon1mus         |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  173 | descansa en paz  |     6 ->     5 | [0 0 0 0 0 1 0 0 0 0] | score decreased |
-|  174 | Radla ^          |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  175 | G G G Moxzorv2   |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  176 | Alex             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  177 | MiLKAAFAKK       |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  178 | Kyle Rittenhouse |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  179 | ReD              |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  180 | poka             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  181 | Smiffi           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  182 | Morcoska         |      5 | [0 0 0 0 0 0 1 0 0 1] | no change |
-|  183 | dude             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  184 | Gross            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  185 | ratemap 0        |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  186 | Xav1             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  187 | HunYoPro         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  188 | Mamlasz          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  189 | UnnamedPlayer    |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  190 | Bosco            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  191 | Wheelchair jumper |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  192 | hond             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  193 | rezil            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  194 | kubislav23       |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  195 | bulleye          |      4 | [0 0 0 0 0 0 0 0 2 0] | no change |
+|  162 | db               |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
+|  163 | Lain             |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
+|  164 | LnA purrp        |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  165 | V1P3RRR          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  166 | coco             |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  167 | jeno             |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
+|  168 | MiLKAAFAKK       |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  169 | descansa en paz  |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  170 | dude             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  171 | daGaara          |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  172 | Smiffi           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  173 | poka             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  174 | Gross            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  175 | gustavson        |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  176 | Kyle Rittenhouse |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  177 | Anon1mus         |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  178 | Morcoska         |      5 | [0 0 0 0 0 0 1 0 0 1] | no change |
+|  179 | bob              |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  180 | Alex             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  181 | ReD              |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  182 | G G G Moxzorv2   |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  183 | r1xye$$          |      5 | [0 0 0 0 0 0 1 0 0 1] | no change |
+|  184 | Radla ^          |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  185 | Bosco            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  186 | mynameisknC      |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  187 | Wheelchair jumper |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  188 | HunYoPro         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  189 | hond             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  190 | o l i m a n t    |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  191 | peroken          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  192 | Mamlasz          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  193 | TEA5URED :: ATHANASIOU |      4 | [0 0 0 0 0 0 0 1 0 1] | no change |
+|  194 | UnnamedPlayer    |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  195 | ratemap 0        |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
 |  196 | modesty          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  197 | mynameisknC      |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  198 | TEA5URED :: ATHANASIOU |      4 | [0 0 0 0 0 0 0 1 0 1] | no change |
-|  199 | peroken          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  200 | o l i m a n t    |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  201 | COR27 steelseries Koxy |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  202 | sijer            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  197 | bulleye          |      4 | [0 0 0 0 0 0 0 0 2 0] | no change |
+|  198 | Xav1             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  199 | kubislav23       |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  200 | rezil            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  201 | L1DER            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  202 | dRDD             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
 |  203 | How is this even possible? |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  204 | dRDD             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  205 | HxHKillua        |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  206 | Romcsi           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  207 | L1DER            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  208 | Spramo           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  209 | Je boy Arazal    |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  210 | Szosziii&39;     |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  204 | szir             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  205 | Romcsi           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  206 | Unknown Soldier  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  207 | Je boy Arazal    |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  208 | Unnamed          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  209 | Spramo           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  210 | sijer            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
 |  211 | CobyBryan        |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  212 | Mystery          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  213 | Kevin            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  214 | Unknown Soldier  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  215 | szir             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  216 | Unnamed          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  217 | Daniel           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  218 | Deto             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  219 | kisFred          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  220 | Geri             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  221 | bluzz            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  222 | OGV1P3RRR        |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  223 | SonicFox         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  224 | Zoom&&1          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  212 | COR27 steelseries Koxy |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  213 | HxHKillua        |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  214 | Mystery          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  215 | Szosziii&39;     |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  216 | Kevin            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  217 | SENSEiBacaRdii1337 |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  218 | JHFan501         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  219 | Geri             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  220 | ECV&39;Mattysko  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  221 | Hamutarto        |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  222 | Doxi             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  223 | Daniel           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  224 | GRE Pascal       |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
 |  225 | InspTowelie      |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  226 | i&39;m so sorry  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  227 | TEA5URED :: VITO |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  228 | UnReal.SmokerZ/Stona |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  229 | ECV&39;Mattysko  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  230 | GRE Pascal       |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  231 | ^0               |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  232 | Get1x.           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  233 | Doxi             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  234 | BlueJay          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  235 | SENSEiBacaRdii1337 |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  236 | JHFan501         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  237 | VaginaThor       |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  238 | r A u l          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  239 | Hamutarto        |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  240 | UnknownSoldier   |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  241 | Sumy             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  242 | clk              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  243 | JHFan816         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  244 | Popsi            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  245 | NOSTRESSMasterOfPuppets |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  246 | Nau              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  247 | NF               |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  248 | IYSownex         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  249 | Verus            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  250 | hwk.             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  226 | Get1x.           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  227 | Zoom&&1          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  228 | ^0               |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  229 | SonicFox         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  230 | OGV1P3RRR        |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  231 | BlueJay          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  232 | kisFred          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  233 | r A u l          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  234 | i&39;m so sorry  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  235 | Deto             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  236 | TEA5URED :: VITO |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  237 | bluzz            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  238 | UnReal.SmokerZ/Stona |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  239 | VaginaThor       |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  240 | JHFan816         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  241 | powerstims       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  242 | Popsi            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  243 | hwk.             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  244 | UnknownSoldier   |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  245 | NF               |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  246 | Lukasz           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  247 | Weston           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  248 | exEAGLE x PACHEE |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  249 | Sumy             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  250 | Nau              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
 |  251 | Geri $ $ $       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  252 | Gerax            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  253 | powerstims       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  254 | Lukasz           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  255 | remember no russian |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  256 | Weston           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  257 | exEAGLE x PACHEE |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  258 | dOxX             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  259 | FrosT ShocK      |     24 -> 0     |    -    | removed from top |
+|  252 | IYSownex         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  253 | Verus            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  254 | remember no russian |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  255 | NOSTRESSMasterOfPuppets |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  256 | dOxX             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  257 | clk              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  258 | Gerax            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
 
 
 ## FPS Category: all
@@ -462,32 +461,32 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |    2 | UnReal.JumperZ/Tona |   2524 | [116 44 50 30 19 26 15 9 9 9] | no change |
 |    3 | wormtongue       |   2191 | [44 60 47 46 32 25 23 17 20 13] | no change |
 |    4 | maci             |   2179 | [85 51 32 23 25 16 19 22 31 19] | no change |
-|    5 | foliasok  dpx    |  1908 ->  1914 | [85 41 20 28 22 19 12 13 10 5] | score increased |
-|    6 | foliasok  kev    |  1470 ->  1469 | [2 23 36 44 34 40 30 27 16 9] | score decreased |
+|    5 | foliasok  dpx    |   1914 | [85 41 20 28 22 19 12 13 10 5] | no change |
+|    6 | foliasok  kev    |   1469 | [2 23 36 44 34 40 30 27 16 9] | no change |
 |    7 | ntech            |   1290 | [28 26 18 27 30 18 21 15 12 20] | no change |
-|    8 | oup^^            |   1277 | [26 32 20 20 20 22 19 17 24 24] | no change |
+|    8 | oup^^            |  1277 ->  1276 | [26 32 20 20 20 22 19 17 24 23] | score decreased |
 |    9 |   BlackmaN       |    990 | [4 11 19 14 25 29 32 32 33 16] | no change |
 |   10 | UnReal.JumperZ/claay |    955 | [12 20 21 19 22 13 19 12 16 13] | no change |
 |   11 | wulf             |    931 | [14 21 16 22 17 18 10 13 17 15] | no change |
 |   12 | Jump4Lifedcoy.   |    899 | [19 15 11 25 13 20 18 10 8 15] | no change |
 |   13 | Roien            |    844 | [8 17 27 16 12 13 5 23 22 13] | no change |
-|   14 | UnReal.JumperZ/picajzl |   845 ->   844 | [1 22 15 22 23 22 10 12 14 10] | score decreased |
+|   14 | UnReal.JumperZ/picajzl |    844 | [1 22 15 22 23 22 10 12 14 10] | no change |
 |   15 | Kecsi            |    784 | [32 21 16 13 6 1 2 2 0 1] | no change |
-|   16 | Moamal           |    736 | [11 9 11 13 16 22 13 15 21 21] | no change |
-|   17 | UnaRkW           |    736 | [24 15 5 14 13 7 9 12 12 14] | no change |
-|   18 | AranyparasztDeres |   704 ->   705 | [1 8 17 20 14 12 23 15 19 28] | score increased |
-|   19 | kjhax            |   502 ->   501 | [0 4 9 12 9 19 17 15 16 15] | score decreased |
-|   20 | Shinji           |   479 ->   477 | [1 4 11 9 14 9 17 16 12 11] | score decreased |
+|   16 | UnaRkW           |    736 | [24 15 5 14 13 7 9 12 12 14] | no change |
+|   17 | Moamal           |    736 | [11 9 11 13 16 22 13 15 21 21] | no change |
+|   18 | AranyparasztDeres |    705 | [1 8 17 20 14 12 23 15 19 28] | no change |
+|   19 | kjhax            |    501 | [0 4 9 12 9 19 17 15 16 15] | no change |
+|   20 | Shinji           |    477 | [1 4 11 9 14 9 17 16 12 11] | no change |
 |   21 | Mousinged x spurii |    405 | [6 3 12 3 7 13 10 9 10 7] | no change |
 |   22 | Pauli            |    396 | [3 5 7 10 11 8 7 10 12 7] | no change |
 |   23 | wazzi            |    388 | [4 7 9 9 6 6 9 9 7 7] | no change |
 |   24 | A v en1 g8e9r    |    386 | [3 5 12 5 10 8 7 8 8 12] | no change |
-|   25 | daskorun         |    358 | [0 4 8 7 13 6 12 7 13 6] | no change |
-|   26 | drawax           |   348 ->   347 | [1 2 8 7 11 9 11 10 6 9] | score decreased |
+|   25 | daskorun         |   358 ->   361 | [0 4 8 7 13 6 12 8 13 6] | score increased |
+|   26 | drawax           |    347 | [1 2 8 7 11 9 11 10 6 9] | no change |
 |   27 | neverlucky       |    347 | [2 4 7 6 7 13 5 10 12 12] | no change |
 |   28 | blaadje/bl444jde/bjd/blade |    293 | [5 8 4 5 6 2 5 7 6 5] | no change |
-|   29 | UnReal.JumperZ/Trela |   290 ->   289 | [1 5 6 6 5 5 12 7 6 8] | score decreased |
-|   30 | Nergy.=          |    288 | [2 4 6 8 6 9 3 4 6 11] | no change |
+|   29 | UnReal.JumperZ/Trela |    289 | [1 5 6 6 5 5 12 7 6 8] | no change |
+|   30 | Nergy.=          |   288 ->   287 | [2 4 6 8 6 9 3 3 7 11] | score decreased |
 |   31 | WEAREJUMPERS chaotic |    276 | [1 3 4 9 9 7 5 8 3 5] | no change |
 |   32 | UnReal.JumperZ/Gr3y |    260 | [0 3 2 3 10 6 9 12 11 12] | no change |
 |   33 | Phylo            |    223 | [1 0 3 6 5 7 7 10 7 10] | no change |
@@ -503,12 +502,12 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   43 | IzNoGoD          |    120 | [3 2 2 4 1 1 1 2 3 1] | no change |
 |   44 | Nexoo            |    108 | [0 0 2 3 0 2 4 7 9 6] | no change |
 |   45 | kLeiN            |    104 | [2 0 4 2 1 1 3 3 3 0] | no change |
-|   46 | Kadel            |     93 | [0 1 1 3 3 5 1 1 1 3] | no change |
-|   47 | Da               |     93 | [0 2 0 4 1 3 4 2 0 4] | no change |
+|   46 | Da               |     93 | [0 2 0 4 1 3 4 2 0 4] | no change |
+|   47 | Kadel            |     93 | [0 1 1 3 3 5 1 1 1 3] | no change |
 |   48 | ^0MaGGoT         |     91 | [1 3 1 0 2 3 2 1 3 2] | no change |
 |   49 | bluzz            |     87 | [0 2 2 2 1 1 4 1 2 5] | no change |
 |   50 | Kryptah          |     80 | [1 1 1 2 1 1 1 5 3 3] | no change |
-|   51 | Mousinged x freax. |     75 | [0 0 1 0 2 5 2 2 5 6] | no change |
+|   51 | Mousinged x freax. |    75 ->    74 | [0 0 1 0 2 5 2 2 4 7] | score decreased |
 |   52 |    GAMEBOY?      |     67 | [0 0 0 2 2 2 3 4 3 1] | no change |
 |   53 | trx              |     64 | [0 0 0 2 0 3 2 4 4 7] | no change |
 |   54 | funki            |     63 | [0 1 0 2 2 0 3 3 2 3] | no change |
@@ -523,38 +522,38 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   63 | Kun              |     51 | [0 0 0 2 0 1 1 4 6 4] | no change |
 |   64 | UnReal.JumperZ/Diggy |     50 | [0 0 1 2 2 0 4 0 0 0] | no change |
 |   65 | Riser?           |     48 | [0 1 2 1 1 0 1 1 1 1] | no change |
-|   66 | Trickshot        |     47 | [0 1 1 3 0 0 0 3 0 0] | no change |
-|   67 | Doctor.          |     47 | [0 0 0 0 3 1 4 2 1 0] | no change |
-|   68 | visio            |     47 | [1 0 1 1 0 3 0 0 2 3] | no change |
+|   66 | Doctor.          |     47 | [0 0 0 0 3 1 4 2 1 0] | no change |
+|   67 | visio            |     47 | [1 0 1 1 0 3 0 0 2 3] | no change |
+|   68 | Trickshot        |     47 | [0 1 1 3 0 0 0 3 0 0] | no change |
 |   69 | ^ImmortalJumpers.dRiO |     46 | [0 0 1 2 1 0 2 1 2 3] | no change |
 |   70 | r A u l          |     45 | [0 2 0 0 1 2 0 1 4 0] | no change |
-|   71 | modesty          |     42 | [1 0 0 2 0 2 1 1 0 1] | no change |
-|   72 | poka             |     42 | [0 0 0 0 1 3 2 1 4 2] | no change |
-|   73 | TheCrazyWolf     |     42 | [0 1 0 2 2 0 1 1 0 0] | no change |
-|   74 | Duje.            |     41 | [0 0 0 1 2 2 0 2 2 2] | no change |
-|   75 | probably kubi    |     41 | [0 1 1 1 2 1 0 0 0 0] | no change |
-|   76 | eddist           |     39 | [2 1 0 0 1 0 1 0 0 0] | no change |
-|   77 | TOTONESKOCIM:Dwinz |     39 | [0 1 1 0 0 2 1 1 2 1] | no change |
+|   71 | poka             |     42 | [0 0 0 0 1 3 2 1 4 2] | no change |
+|   72 | TheCrazyWolf     |     42 | [0 1 0 2 2 0 1 1 0 0] | no change |
+|   73 | modesty          |     42 | [1 0 0 2 0 2 1 1 0 1] | no change |
+|   74 | probably kubi    |     41 | [0 1 1 1 2 1 0 0 0 0] | no change |
+|   75 | Duje.            |     41 | [0 0 0 1 2 2 0 2 2 2] | no change |
+|   76 | TOTONESKOCIM:Dwinz |     39 | [0 1 1 0 0 2 1 1 2 1] | no change |
+|   77 | eddist           |     39 | [2 1 0 0 1 0 1 0 0 0] | no change |
 |   78 | Anon1mus         |     37 | [0 0 0 1 1 3 1 1 1 0] | no change |
 |   79 | &39;,&39; QrwAx &39;, |     34 | [0 0 1 0 2 1 1 1 0 2] | no change |
 |   80 | SutaSanyi        |     34 | [0 1 1 0 1 1 0 1 0 3] | no change |
 |   81 | JHFan604         |     31 | [0 1 2 0 1 0 0 0 0 0] | no change |
-|   82 | fLY              |     30 | [0 0 0 2 0 1 2 1 0 0] | no change |
-|   83 | JoKeR            |     30 | [0 0 0 1 0 1 4 0 0 2] | no change |
+|   82 | JoKeR            |     30 | [0 0 0 1 0 1 4 0 0 2] | no change |
+|   83 | fLY              |     30 | [0 0 0 2 0 1 2 1 0 0] | no change |
 |   84 | treaxer          |     29 | [0 0 0 1 2 0 2 0 0 2] | no change |
 |   85 | unarkw alt       |     28 | [0 1 1 0 0 1 1 0 1 0] | no change |
 |   86 | Peter33          |     28 | [0 0 1 1 0 0 2 0 2 1] | no change |
 |   87 | db               |     27 | [0 0 1 0 0 1 1 3 0 1] | no change |
 |   88 | KappaSquad febo  |     25 | [0 0 0 0 1 1 2 0 2 2] | no change |
-|   89 | Kyle Rittenhouse |     24 | [0 0 1 1 0 1 1 0 0 0] | no change |
-|   90 | WINSTON          |     24 | [0 0 0 0 1 2 0 1 2 1] | no change |
+|   89 | WINSTON          |     24 | [0 0 0 0 1 2 0 1 2 1] | no change |
+|   90 | Kyle Rittenhouse |     24 | [0 0 1 1 0 1 1 0 0 0] | no change |
 |   91 | deletemyexistence |     23 | [1 1 0 0 0 0 1 0 0 0] | no change |
 |   92 | pachee           |     23 | [1 0 0 1 0 0 0 1 0 3] | no change |
-|   93 | shadowbloom      |     22 | [0 1 0 1 1 0 0 0 0 0] | no change |
-|   94 | LanMyIn The Bed  |     22 | [0 0 0 1 0 1 0 2 1 2] | no change |
+|   93 | LanMyIn The Bed  |     22 | [0 0 0 1 0 1 0 2 1 2] | no change |
+|   94 | shadowbloom      |     22 | [0 1 0 1 1 0 0 0 0 0] | no change |
 |   95 | MusTa            |     20 | [0 0 0 0 2 0 1 0 1 2] | no change |
-|   96 | calum            |     19 | [0 1 0 0 1 0 1 0 0 0] | no change |
-|   97 | Dom1natoRRR      |     19 | [0 0 0 0 1 1 0 2 0 2] | no change |
+|   96 | Dom1natoRRR      |     19 | [0 0 0 0 1 1 0 2 0 2] | no change |
+|   97 | calum            |     19 | [0 1 0 0 1 0 1 0 0 0] | no change |
 |   98 | busko            |     18 | [0 0 1 0 0 2 0 0 0 0] | no change |
 |   99 | szir             |     18 | [0 0 0 0 0 2 0 0 3 2] | no change |
 |  100 | EpMate           |     18 | [0 0 1 1 0 0 0 1 0 0] | no change |
@@ -562,140 +561,139 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |  102 | skazy            |     17 | [0 0 0 0 2 1 0 0 0 0] | no change |
 |  103 | phantasmagoria   |     17 | [0 0 0 0 0 0 1 2 3 1] | no change |
 |  104 | &39;ShepZ        |     17 | [0 1 1 0 0 0 0 0 0 0] | no change |
-|  105 | szivar           |    17 ->    16 | [0 0 0 0 0 1 1 1 1 2] | score decreased |
+|  105 | Szoldzser        |     16 | [0 0 0 1 0 1 1 0 0 0] | no change |
 |  106 | linox            |     16 | [0 0 0 0 0 1 0 2 1 3] | no change |
-|  107 | Szoldzser        |     16 | [0 0 0 1 0 1 1 0 0 0] | no change |
-|  108 | Smiffi           |     16 | [0 0 1 0 0 1 0 1 0 0] | no change |
+|  107 | Smiffi           |     16 | [0 0 1 0 0 1 0 1 0 0] | no change |
+|  108 | szivar           |     16 | [0 0 0 0 0 1 1 1 1 2] | no change |
 |  109 | Zawwar.          |     16 | [1 0 0 0 0 0 1 0 1 0] | no change |
-|  110 | Doxi             |     15 | [0 0 0 0 2 0 0 1 0 0] | no change |
+|  110 | Titan.           |     15 | [0 0 0 0 0 1 1 0 2 2] | no change |
 |  111 | aids             |     15 | [0 1 0 0 1 0 0 0 0 0] | no change |
 |  112 | AmBB...          |     15 | [0 0 0 1 1 0 0 0 1 0] | no change |
-|  113 | Titan.           |     15 | [0 0 0 0 0 1 1 0 2 2] | no change |
-|  114 | Jump4LifeBaSeM   |     14 | [0 0 1 0 0 0 1 0 1 0] | no change |
-|  115 | kubislav23       |     14 | [1 0 0 0 0 0 1 0 0 0] | no change |
-|  116 | ^proTotype.      |     14 | [0 0 0 0 0 1 1 1 0 2] | no change |
-|  117 | ikuminusz        |     13 | [0 0 1 0 0 0 1 0 0 1] | no change |
-|  118 | sintax           |     13 | [0 0 0 0 0 2 0 1 0 0] | no change |
-|  119 | stym             |     13 | [0 0 0 0 0 2 0 0 0 3] | no change |
+|  113 | Doxi             |     15 | [0 0 0 0 2 0 0 1 0 0] | no change |
+|  114 | ^proTotype.      |     14 | [0 0 0 0 0 1 1 1 0 2] | no change |
+|  115 | Jump4LifeBaSeM   |     14 | [0 0 1 0 0 0 1 0 1 0] | no change |
+|  116 | kubislav23       |     14 | [1 0 0 0 0 0 1 0 0 0] | no change |
+|  117 | sintax           |     13 | [0 0 0 0 0 2 0 1 0 0] | no change |
+|  118 | ikuminusz        |     13 | [0 0 1 0 0 0 1 0 0 1] | no change |
+|  119 | Bagolybaszok piton |     13 | [0 0 0 0 0 0 0 3 1 2] | no change |
 |  120 | loq              |     13 | [0 0 0 0 0 0 2 1 0 2] | no change |
-|  121 | Bagolybaszok piton |     13 | [0 0 0 0 0 0 0 3 1 2] | no change |
-|  122 | ratemap 0        |     13 | [0 0 0 1 0 0 1 0 0 2] | no change |
-|  123 | feelthepower  TOMBRADY |     13 | [0 1 0 0 0 0 1 0 0 0] | no change |
+|  121 | feelthepower  TOMBRADY |     13 | [0 1 0 0 0 0 1 0 0 0] | no change |
+|  122 | stym             |     13 | [0 0 0 0 0 2 0 0 0 3] | no change |
+|  123 | ratemap 0        |     13 | [0 0 0 1 0 0 1 0 0 2] | no change |
 |  124 | enzo.            |     13 | [0 0 1 0 0 0 0 1 0 2] | no change |
-|  125 | wawd x dezzii    |     12 | [0 0 0 0 1 1 0 0 0 1] | no change |
-|  126 | Waar             |     12 | [0 0 1 0 0 0 1 0 0 0] | no change |
-|  127 | Sly4561          |     12 | [0 1 0 0 0 0 0 1 0 0] | no change |
-|  128 | JHFan189         |     12 | [0 1 0 0 0 0 0 1 0 0] | no change |
-|  129 | Blade / Blade    |     11 | [0 0 0 1 0 0 0 0 2 0] | no change |
+|  125 | Waar             |     12 | [0 0 1 0 0 0 1 0 0 0] | no change |
+|  126 | Sly4561          |     12 | [0 1 0 0 0 0 0 1 0 0] | no change |
+|  127 | JHFan189         |     12 | [0 1 0 0 0 0 0 1 0 0] | no change |
+|  128 | wawd x dezzii    |     12 | [0 0 0 0 1 1 0 0 0 1] | no change |
+|  129 | Seez             |     11 | [0 0 0 0 0 0 1 0 3 1] | no change |
 |  130 | UnReal.JumperZ/Floater |     11 | [0 0 0 0 1 0 0 1 0 2] | no change |
 |  131 | VaginaThor       |     11 | [0 1 0 0 0 0 0 0 1 0] | no change |
-|  132 | Victima          |     11 | [0 0 0 1 0 0 0 1 0 1] | no change |
-|  133 | UnReal.SmokerZ/Stona |     11 | [0 0 0 0 1 1 0 0 0 0] | no change |
-|  134 | Seez             |     11 | [0 0 0 0 0 0 1 0 3 1] | no change |
-|  135 | StrafedGaming   Fibo |     11 | [0 0 0 1 0 0 1 0 0 0] | no change |
-|  136 | Pares928         |     10 | [0 0 0 0 0 0 1 2 0 0] | no change |
+|  132 | UnReal.SmokerZ/Stona |     11 | [0 0 0 0 1 1 0 0 0 0] | no change |
+|  133 | StrafedGaming   Fibo |     11 | [0 0 0 1 0 0 1 0 0 0] | no change |
+|  134 | Blade / Blade    |     11 | [0 0 0 1 0 0 0 0 2 0] | no change |
+|  135 | Victima          |     11 | [0 0 0 1 0 0 0 1 0 1] | no change |
+|  136 | Farek bacsi      |     10 | [0 0 0 0 0 1 0 1 1 0] | no change |
 |  137 | ^ImmortalJumpers.Greg |     10 | [0 0 0 0 1 0 1 0 0 0] | no change |
 |  138 | n1kjs            |     10 | [0 0 0 0 0 0 0 3 0 1] | no change |
-|  139 | Farek bacsi      |     10 | [0 0 0 0 0 1 0 1 1 0] | no change |
-|  140 | Mikro            |      9 | [0 0 0 0 0 1 1 0 0 0] | no change |
-|  141 | Lina&39;         |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  142 | ^4               |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  143 | Lana             |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  144 | spd              |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  145 | Morcoska         |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  146 | o l i m a n t    |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  139 | Pares928         |     10 | [0 0 0 0 0 0 1 2 0 0] | no change |
+|  140 | Lina&39;         |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  141 | Mikro            |      9 | [0 0 0 0 0 1 1 0 0 0] | no change |
+|  142 | shadY            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  143 | Estoy aprendiendo espanol |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  144 | ^4               |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  145 | Lana             |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  146 | joinTka          |      8 | [0 0 0 0 0 0 0 0 2 4] | no change |
 |  147 | Brennt           |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  148 | JHFan145         |  - ->      8 |  [0 0 0 0 0 1 0 0 1 1] | new in top      |
-|  149 | shadY            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  150 | Black Sheep      |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  151 | Estoy aprendiendo espanol |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  152 | joinTka          |      8 | [0 0 0 0 0 0 0 0 2 4] | no change |
-|  153 | Faker:D&&1       |      8 | [0 0 0 0 0 0 0 2 1 0] | no change |
-|  154 | Fixer            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  155 | bob              |      7 | [0 0 0 0 0 1 0 0 0 2] | no change |
-|  156 | Matyizom         |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
+|  148 | Black Sheep      |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  149 | o l i m a n t    |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  150 | spd              |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  151 | Faker:D&&1       |      8 | [0 0 0 0 0 0 0 2 1 0] | no change |
+|  152 | JHFan145         |      8 | [0 0 0 0 0 1 0 0 1 1] | no change |
+|  153 | Morcoska         |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  154 | un1ty eZ1O..     |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  155 | Fixer            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  156 | Skorpiik         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
 |  157 | Pat^FPS          |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  158 | Skorpiik         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  159 | un1ty eZ1O..     |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  160 | War Eagle        |     8 ->     7 | [0 0 0 0 0 0 1 0 0 3] | score decreased |
-|  161 | lazlo            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  162 | lucifer          |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
-|  163 | WONDERFUL artis  |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  164 | IceBlitZ         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  165 | TheproOne        |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
-|  166 | NoVasaur$        |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  167 | Vori             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  168 | ReD              |      5 | [0 0 0 0 0 0 0 0 2 1] | no change |
-|  169 | adi              |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  170 | Moerman          |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  171 | FoXy             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  172 | deadboy          |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  173 | BaaaNaaaNaaa :   |      5 | [0 0 0 0 0 0 0 1 1 0] | no change |
-|  174 | Salem            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  175 | peter33          |      5 | [0 0 0 0 0 0 0 0 1 3] | no change |
-|  176 | Lukasz           |      5 | [0 0 0 0 0 0 0 1 1 0] | no change |
-|  177 | Banana           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  178 | &39;Gemini       |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  179 | werax.           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  180 | Vas^kluks        |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  158 | lazlo            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  159 | War Eagle        |      7 | [0 0 0 0 0 0 1 0 0 3] | no change |
+|  160 | bob              |      7 | [0 0 0 0 0 1 0 0 0 2] | no change |
+|  161 | Matyizom         |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
+|  162 | NoVasaur$        |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  163 | lucifer          |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
+|  164 | TheproOne        |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
+|  165 | IceBlitZ         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  166 | WONDERFUL artis  |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  167 | deadboy          |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  168 | Banana           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  169 | FoXy             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  170 | BaaaNaaaNaaa :   |      5 | [0 0 0 0 0 0 0 1 1 0] | no change |
+|  171 | &39;Gemini       |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  172 | Moerman          |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  173 | ReD              |      5 | [0 0 0 0 0 0 0 0 2 1] | no change |
+|  174 | werax.           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  175 | Vas^kluks        |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  176 | Salem            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  177 | peter33          |      5 | [0 0 0 0 0 0 0 0 1 3] | no change |
+|  178 | Lukasz           |      5 | [0 0 0 0 0 0 0 1 1 0] | no change |
+|  179 | adi              |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  180 | Vori             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
 |  181 | RESSi            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  182 | ocsedbuzi        |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  182 | JHFan754         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
 |  183 | Solar Beam       |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  184 | .neverborn xZZZon |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  185 | idiot2482nade:   |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  186 | Fox              |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  187 | COR27 steelseries DwX? |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  188 | JHFan754         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  189 | Kawabunga        |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  190 | grab             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  191 | shtff            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  192 | Statinopia       |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  193 | bandika          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  194 | ScBumba          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  184 | shtff            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  185 | Kawabunga        |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  186 | idiot2482nade:   |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  187 | .neverborn xZZZon |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  188 | Statinopia       |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  189 | grab             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  190 | COR27 steelseries DwX? |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  191 | Fox              |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  192 | ScBumba          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  193 | ocsedbuzi        |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  194 | bandika          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
 |  195 | V1P3RRR          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  196 | NF               |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  197 | descansa en paz  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  198 | Stehi the nade abuser |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  196 | Unnamed          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  197 | MilkaaTHEgOd     |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
+|  198 | TyFun            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
 |  199 | Dutchie          |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
-|  200 | TyFun            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  201 | fishy            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  202 | Haxer            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  200 | Deto             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  201 | Stehi the nade abuser |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  202 | NF               |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
 |  203 | HaRdJuMpZoLi     |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  204 | slabness         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  205 | MilkaaTHEgOd     |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
-|  206 | ShepZ&39;&39;    |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  207 | Deto             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  208 | Unnamed          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  209 | Xerox:           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  210 | MerliN           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  211 | Poe              |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  212 | Twetty           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  213 | MiniCsiki        |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  214 | junior           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  215 | TEA5URED :: ATHANASIOU |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  216 | Shawn of the Dead |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  217 | lynz             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  218 | pkm4st3r         |      2 | [0 0 0 0 0 0 0 0 0 2] | no change |
-|  219 | kciD giB oS evaH I |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  220 | mEnuo            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  221 | ^                |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  222 | un88x            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  223 | yes              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  224 | Danny            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  225 | itsLoevve        |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  226 | skuby            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  227 | Khemotoksz       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  204 | Xerox:           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  205 | descansa en paz  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  206 | slabness         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  207 | Haxer            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  208 | fishy            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  209 | ShepZ&39;&39;    |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  210 | junior           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  211 | Twetty           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  212 | kciD giB oS evaH I |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  213 | Shawn of the Dead |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  214 | lynz             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  215 | MerliN           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  216 | Poe              |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  217 | TEA5URED :: ATHANASIOU |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  218 | MiniCsiki        |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  219 | pkm4st3r         |      2 | [0 0 0 0 0 0 0 0 0 2] | no change |
+|  220 | unkno soldja     |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  221 | itsLoevve        |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  222 | Heim             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  223 | Domper           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  224 | mEnuo            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  225 | nnnnnnnnnnnn     |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  226 | yes              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  227 | Danny            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
 |  228 | Bosco            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
 |  229 | Ace7             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  230 | nnnnnnnnnnnn     |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  231 | ^0s P i k e      |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  232 | Heim             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  233 | fuller           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  230 | ^                |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  231 | fuller           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  232 | JHFan467         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  233 | ^0s P i k e      |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
 |  234 | Kildal           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  235 | unkno soldja     |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  236 | Domper           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  237 | JHFan467         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  238 | FrosT ShocK      |      6 -> 0     |    -    | removed from top |
+|  235 | Khemotoksz       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  236 | un88x            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  237 | skuby            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
 
 
 ## FPS Category: mix
@@ -709,7 +707,7 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |    6 | oup^^            |    938 | [18 14 27 18 18 12 12 10 15 14] | no change |
 |    7 | wulf             |    857 | [34 25 16 6 7 8 4 4 5 2] | no change |
 |    8 | Shinji           |    830 | [19 12 21 18 21 11 10 2 4 3] | no change |
-|    9 | AranyparasztDeres |   808 ->   818 | [7 15 23 16 23 18 9 9 12 2] | score increased |
+|    9 | AranyparasztDeres |    818 | [7 15 23 16 23 18 9 9 12 2] | no change |
 |   10 | daskorun         |    734 | [5 8 12 19 18 21 19 18 14 12] | no change |
 |   11 | Unknown          |    693 | [35 27 8 0 3 1 1 2 0 3] | no change |
 |   12 | ntech            |    693 | [22 23 12 9 8 6 6 1 1 0] | no change |
@@ -751,8 +749,8 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   48 | Ariana Grande    |    128 | [0 0 3 3 0 8 4 5 3 6] | no change |
 |   49 | pachee           |    128 | [2 2 3 4 0 1 4 2 5 1] | no change |
 |   50 | UnReal.JumperZ/picajzl |    127 | [7 2 0 4 0 0 1 1 2 0] | no change |
-|   51 | UnReal.JumperZ/claay |    111 | [1 2 5 2 2 2 1 1 0 0] | no change |
-|   52 | db               |    111 | [0 1 1 2 1 4 7 5 3 5] | no change |
+|   51 | db               |    111 | [0 1 1 2 1 4 7 5 3 5] | no change |
+|   52 | UnReal.JumperZ/claay |    111 | [1 2 5 2 2 2 1 1 0 0] | no change |
 |   53 | Skorpiik         |    108 | [1 2 5 3 0 3 0 0 2 0] | no change |
 |   54 | WEAREJUMPERS chaotic |    107 | [2 1 2 1 4 0 4 1 3 6] | no change |
 |   55 | UnReal.JumperZ/Trela |    105 | [3 1 4 1 2 0 1 3 1 0] | no change |
@@ -771,8 +769,8 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   68 | lynz             |     79 | [0 0 1 2 3 4 1 2 3 3] | no change |
 |   69 | pitterer         |     79 | [0 0 1 3 3 1 4 2 1 3] | no change |
 |   70 | Unkown Soldier   |     79 | [1 0 0 3 1 1 1 4 7 7] | no change |
-|   71 | fLY              |     78 | [0 0 2 1 1 3 3 4 3 4] | no change |
-|   72 | Sly4561          |     78 | [0 1 1 1 1 5 4 1 1 2] | no change |
+|   71 | Sly4561          |     78 | [0 1 1 1 1 5 4 1 1 2] | no change |
+|   72 | fLY              |     78 | [0 0 2 1 1 3 3 4 3 4] | no change |
 |   73 | Mikro            |     77 | [0 0 2 3 0 2 2 4 3 4] | no change |
 |   74 | Kadel            |     76 | [0 2 0 2 4 1 1 3 1 0] | no change |
 |   75 | stym             |     75 | [0 0 2 0 4 1 3 2 4 4] | no change |
@@ -783,542 +781,542 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   80 | CareKajze        |     71 | [0 2 0 3 1 1 2 2 3 1] | no change |
 |   81 | dOxX             |     69 | [0 1 0 1 1 2 3 7 1 2] | no change |
 |   82 | ^proTotype.      |     68 | [2 1 1 0 2 0 1 3 3 0] | no change |
-|   83 | Radla ^          |     67 | [1 1 0 2 1 3 2 0 1 3] | no change |
+|   83 | Trickshot        |     67 | [0 1 2 0 1 3 2 2 2 3] | no change |
 |   84 | SENSEiBacaRdii1337 |     67 | [0 1 1 2 0 2 4 2 2 0] | no change |
-|   85 | Trickshot        |     67 | [0 1 2 0 1 3 2 2 2 3] | no change |
-|   86 | hAmi             |     65 | [0 2 2 1 1 2 1 1 0 1] | no change |
-|   87 | Kiskacsa         |     65 | [0 0 1 0 3 1 2 4 6 2] | no change |
-|   88 | szivar           |    65 ->    64 | [0 1 1 2 1 2 2 1 1 4] | score decreased |
-|   89 | blaadje/bl444jde/bjd/blade |     63 | [0 1 2 2 1 2 1 0 2 0] | no change |
-|   90 | TOTONESKOCIM:Dwinz |     63 | [1 2 0 2 2 1 0 1 0 1] | no change |
+|   85 | Radla ^          |     67 | [1 1 0 2 1 3 2 0 1 3] | no change |
+|   86 | Kiskacsa         |     65 | [0 0 1 0 3 1 2 4 6 2] | no change |
+|   87 | hAmi             |     65 | [0 2 2 1 1 2 1 1 0 1] | no change |
+|   88 | szivar           |     64 | [0 1 1 2 1 2 2 1 1 4] | no change |
+|   89 | TOTONESKOCIM:Dwinz |     63 | [1 2 0 2 2 1 0 1 0 1] | no change |
+|   90 | blaadje/bl444jde/bjd/blade |     63 | [0 1 2 2 1 2 1 0 2 0] | no change |
 |   91 | Gerax            |     62 | [0 0 0 4 0 1 2 4 4 1] | no change |
 |   92 | Kryptah          |     61 | [1 1 1 0 1 1 4 2 0 1] | no change |
-|   93 | JHFan189         |     60 | [0 2 0 1 4 1 1 0 0 2] | no change |
-|   94 | hitz             |     60 | [0 0 0 1 1 6 1 2 1 5] | no change |
+|   93 | hitz             |     60 | [0 0 0 1 1 6 1 2 1 5] | no change |
+|   94 | JHFan189         |     60 | [0 2 0 1 4 1 1 0 0 2] | no change |
 |   95 | CRASh borzi      |     59 | [0 2 0 0 3 0 1 3 4 2] | no change |
 |   96 | turncoat 8D      |     56 | [2 0 0 2 1 1 2 0 1 1] | no change |
 |   97 | poka             |     55 | [1 1 0 1 1 3 0 2 1 0] | no change |
 |   98 | shondofan69      |     52 | [0 4 1 0 1 0 0 0 0 2] | no change |
-|   99 | Daz              |     50 | [0 1 0 3 0 0 1 4 2 0] | no change |
-|  100 | drawax           |     50 | [0 0 1 1 1 0 3 5 1 0] | no change |
-|  101 | Kevin.           |     48 | [0 1 2 1 0 1 2 1 0 0] | no change |
-|  102 | LEGACY borzi     |     48 | [0 0 0 1 2 2 3 1 1 2] | no change |
+|   99 | drawax           |     50 | [0 0 1 1 1 0 3 5 1 0] | no change |
+|  100 | Daz              |     50 | [0 1 0 3 0 0 1 4 2 0] | no change |
+|  101 | LEGACY borzi     |     48 | [0 0 0 1 2 2 3 1 1 2] | no change |
+|  102 | Kevin.           |     48 | [0 1 2 1 0 1 2 1 0 0] | no change |
 |  103 | feelthepower  TOMBRADY |     47 | [2 2 0 0 0 0 2 0 0 1] | no change |
 |  104 | Unknown Soldier  |     45 | [0 0 1 2 2 1 0 1 1 1] | no change |
 |  105 | JHFan580         |     44 | [0 0 0 3 2 1 1 0 1 0] | no change |
-|  106 | Seez             |     44 | [0 0 0 2 1 2 3 0 1 0] | no change |
-|  107 | Pares928         |     44 | [1 0 2 1 1 1 0 0 0 0] | no change |
+|  106 | SPRIKEH          |     44 | [2 1 1 1 0 0 0 0 0 0] | no change |
+|  107 | Seez             |     44 | [0 0 0 2 1 2 3 0 1 0] | no change |
 |  108 | spd              |     44 | [0 0 1 1 0 2 2 1 3 2] | no change |
-|  109 | SPRIKEH          |     44 | [2 1 1 1 0 0 0 0 0 0] | no change |
+|  109 | Pares928         |     44 | [1 0 2 1 1 1 0 0 0 0] | no change |
 |  110 | skazy            |     43 | [0 0 0 0 3 2 2 2 0 1] | no change |
 |  111 | Jump4Lifedcoy.   |     43 | [1 0 0 2 0 2 0 2 1 1] | no change |
 |  112 | probably kubi    |     43 | [1 0 1 0 2 2 0 1 0 0] | no change |
-|  113 | Titan.           |     42 | [0 1 1 1 3 0 0 0 0 0] | no change |
-|  114 | AnaNa$           |     42 | [1 0 0 1 0 2 1 3 1 0] | no change |
-|  115 | este van         |     42 | [0 1 0 1 2 2 1 0 0 0] | no change |
+|  113 | este van         |     42 | [0 1 0 1 2 2 1 0 0 0] | no change |
+|  114 | Titan.           |     42 | [0 1 1 1 3 0 0 0 0 0] | no change |
+|  115 | AnaNa$           |     42 | [1 0 0 1 0 2 1 3 1 0] | no change |
 |  116 | ^ImmortalJumpers.Muki |     41 | [1 1 1 0 0 0 2 2 0 0] | no change |
-|  117 | IYS ownex        |     40 | [0 1 0 3 1 0 0 1 0 1] | no change |
+|  117 | Bagolybaszok piton |     40 | [0 0 1 0 1 2 1 2 3 0] | no change |
 |  118 | Mousinged x wengi? |     40 | [0 1 2 0 1 1 0 1 0 1] | no change |
-|  119 | .neverborn xZZZon |     40 | [0 0 2 2 1 0 1 0 0 0] | no change |
-|  120 | Bagolybaszok piton |     40 | [0 0 1 0 1 2 1 2 3 0] | no change |
-|  121 | CobyBryan        |     39 | [0 0 0 2 2 1 2 0 0 0] | no change |
+|  119 | IYS ownex        |     40 | [0 1 0 3 1 0 0 1 0 1] | no change |
+|  120 | .neverborn xZZZon |     40 | [0 0 2 2 1 0 1 0 0 0] | no change |
+|  121 | UnReal.JumperZ/Diggy |     39 | [0 1 0 3 1 0 0 1 0 0] | no change |
 |  122 | Vas^kluks        |     39 | [0 1 1 0 0 3 0 0 3 1] | no change |
-|  123 | UnReal.JumperZ/Diggy |     39 | [0 1 0 3 1 0 0 1 0 0] | no change |
+|  123 | CobyBryan        |     39 | [0 0 0 2 2 1 2 0 0 0] | no change |
 |  124 | wawd x dezzii    |     38 | [0 1 0 1 1 2 0 1 0 3] | no change |
-|  125 | Eszterrr         |     38 | [0 0 0 1 5 0 0 0 0 1] | no change |
-|  126 | JHFan467         |     38 | [0 1 0 0 1 2 2 1 1 0] | no change |
+|  125 | JHFan467         |     38 | [0 1 0 0 1 2 2 1 1 0] | no change |
+|  126 | Eszterrr         |     38 | [0 0 0 1 5 0 0 0 0 1] | no change |
 |  127 | n1kjs            |     37 | [0 0 1 0 0 1 3 3 0 3] | no change |
 |  128 | unbind T         |     37 | [0 0 0 2 1 2 1 0 1 1] | no change |
-|  129 | Smiffi           |     36 | [1 2 1 0 0 0 0 0 0 0] | no change |
+|  129 | Doctor.          |     36 | [1 0 0 1 1 1 0 1 2 1] | no change |
 |  130 | fishy            |     36 | [0 0 2 1 0 1 0 1 1 3] | no change |
-|  131 | Doctor.          |     36 | [1 0 0 1 1 1 0 1 2 1] | no change |
+|  131 | Smiffi           |     36 | [1 2 1 0 0 0 0 0 0 0] | no change |
 |  132 | noobert          |     35 | [0 0 0 1 2 1 1 0 2 3] | no change |
 |  133 | mEnuo            |     33 | [0 0 3 0 0 0 1 0 1 3] | no change |
 |  134 | JizZo            |     32 | [0 0 0 0 3 0 0 3 2 1] | no change |
-|  135 | macsek           |     32 | [0 0 1 0 1 0 1 1 4 3] | no change |
-|  136 | LewkoFTW         |     32 | [0 0 1 1 1 0 1 1 1 2] | no change |
+|  135 | LewkoFTW         |     32 | [0 0 1 1 1 0 1 1 1 2] | no change |
+|  136 | macsek           |     32 | [0 0 1 0 1 0 1 1 4 3] | no change |
 |  137 | JanaTea          |     31 | [0 0 0 3 0 0 1 1 1 1] | no change |
 |  138 | &39;ShepZ        |     30 | [0 1 0 2 0 1 0 0 0 2] | no change |
-|  139 | GROUP THERAPY  GAMEBOY? |     30 | [0 1 0 0 2 1 1 0 0 0] | no change |
-|  140 | szir             |     30 | [1 0 0 0 1 1 2 0 0 1] | no change |
-|  141 | enzo.            |     29 | [0 0 1 2 0 0 1 0 0 3] | no change |
+|  139 | szir             |     30 | [1 0 0 0 1 1 2 0 0 1] | no change |
+|  140 | GROUP THERAPY  GAMEBOY? |     30 | [0 1 0 0 2 1 1 0 0 0] | no change |
+|  141 | Red              |     29 | [0 0 0 2 1 0 1 1 1 0] | no change |
 |  142 | phantasmagoria   |     29 | [0 0 2 1 1 0 0 0 0 0] | no change |
-|  143 | Red              |     29 | [0 0 0 2 1 0 1 1 1 0] | no change |
+|  143 | enzo.            |     29 | [0 0 1 2 0 0 1 0 0 3] | no change |
 |  144 | bulleye          |     28 | [0 2 0 0 1 0 1 0 0 0] | no change |
 |  145 | onzuka :         |     28 | [0 0 1 2 0 0 0 2 0 0] | no change |
 |  146 | tech             |     27 | [0 0 1 0 2 1 0 0 0 2] | no change |
 |  147 |                  |     27 | [0 0 1 0 0 1 2 2 0 0] | no change |
-|  148 | UnnamedPlayer    |     26 | [0 0 1 1 0 0 0 2 2 1] | no change |
-|  149 | eni.             |     26 | [0 0 0 0 2 0 0 1 5 1] | no change |
-|  150 | shadowbloom      |     25 | [1 1 0 0 1 0 0 0 0 0] | no change |
-|  151 | Dom1natoRRR      |     25 | [0 0 1 0 1 0 2 1 0 0] | no change |
-|  152 | Jump4LifePall    |     25 | [0 0 1 0 0 1 0 3 0 3] | no change |
-|  153 | Bronkiitti       |     25 | [0 1 0 0 2 0 0 0 2 0] | no change |
-|  154 | FR13ENDS ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„ |     25 | [1 0 0 0 1 0 1 1 1 0] | no change |
-|  155 | &39;,&39; QrwAx &39;, |     24 | [0 2 0 0 1 0 0 0 0 0] | no change |
-|  156 | COR27 steelseries sfrzx |     24 | [0 0 0 2 0 1 1 0 0 1] | no change |
-|  157 | piece of solo queue trash. |     24 | [0 0 0 1 1 0 2 1 0 0] | no change |
-|  158 | kjhax            |     24 | [0 1 0 0 0 1 2 0 0 2] | no change |
-|  159 | grab             |     24 | [0 0 0 1 1 0 1 1 1 2] | no change |
-|  160 | sijer            |     24 | [0 0 0 0 1 1 2 1 0 2] | no change |
-|  161 | loq              |     23 | [0 0 0 0 1 2 1 1 0 0] | no change |
-|  162 | szocska          |     23 | [0 0 0 0 1 2 1 0 1 1] | no change |
-|  163 | Morcoska         |     23 | [1 1 0 0 0 0 1 0 0 0] | no change |
-|  164 | adi              |     23 | [0 0 0 1 2 0 1 0 0 0] | no change |
-|  165 | Redy             |     23 | [0 0 0 2 1 0 0 1 0 0] | no change |
-|  166 | Zawwar.          |     23 | [1 1 0 0 0 0 0 0 2 0] | no change |
-|  167 | hwk.             |     22 | [0 0 0 0 0 1 1 4 0 1] | no change |
-|  168 | A v en1 g8e9r    |     22 | [0 1 0 1 1 0 0 0 0 0] | no change |
+|  148 | eni.             |     26 | [0 0 0 0 2 0 0 1 5 1] | no change |
+|  149 | UnnamedPlayer    |     26 | [0 0 1 1 0 0 0 2 2 1] | no change |
+|  150 | FR13ENDS ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„ |     25 | [1 0 0 0 1 0 1 1 1 0] | no change |
+|  151 | Jump4LifePall    |     25 | [0 0 1 0 0 1 0 3 0 3] | no change |
+|  152 | Dom1natoRRR      |     25 | [0 0 1 0 1 0 2 1 0 0] | no change |
+|  153 | shadowbloom      |     25 | [1 1 0 0 1 0 0 0 0 0] | no change |
+|  154 | Bronkiitti       |     25 | [0 1 0 0 2 0 0 0 2 0] | no change |
+|  155 | piece of solo queue trash. |     24 | [0 0 0 1 1 0 2 1 0 0] | no change |
+|  156 | sijer            |     24 | [0 0 0 0 1 1 2 1 0 2] | no change |
+|  157 | grab             |     24 | [0 0 0 1 1 0 1 1 1 2] | no change |
+|  158 | COR27 steelseries sfrzx |     24 | [0 0 0 2 0 1 1 0 0 1] | no change |
+|  159 | &39;,&39; QrwAx &39;, |     24 | [0 2 0 0 1 0 0 0 0 0] | no change |
+|  160 | kjhax            |     24 | [0 1 0 0 0 1 2 0 0 2] | no change |
+|  161 | Zawwar.          |     23 | [1 1 0 0 0 0 0 0 2 0] | no change |
+|  162 | Redy             |     23 | [0 0 0 2 1 0 0 1 0 0] | no change |
+|  163 | adi              |     23 | [0 0 0 1 2 0 1 0 0 0] | no change |
+|  164 | Morcoska         |     23 | [1 1 0 0 0 0 1 0 0 0] | no change |
+|  165 | loq              |     23 | [0 0 0 0 1 2 1 1 0 0] | no change |
+|  166 | szocska          |     23 | [0 0 0 0 1 2 1 0 1 1] | no change |
+|  167 | A v en1 g8e9r    |     22 | [0 1 0 1 1 0 0 0 0 0] | no change |
+|  168 | hwk.             |     22 | [0 0 0 0 0 1 1 4 0 1] | no change |
 |  169 | tannenzapfen     |     22 | [0 0 1 0 2 0 0 0 1 0] | no change |
-|  170 | REDsherpa        |     21 | [0 0 0 0 1 1 1 2 0 0] | no change |
-|  171 | IzNoGoD          |     21 | [0 0 0 0 1 3 0 0 0 0] | no change |
-|  172 | Kawabunga        |     21 | [0 1 0 0 0 1 1 0 1 1] | no change |
+|  170 | zericu           |     21 | [0 0 1 0 1 0 0 1 2 0] | no change |
+|  171 | BANHAMMER Gaara  |     21 | [0 0 1 0 1 1 0 0 0 2] | no change |
+|  172 | TEA5URED :: VITO |     21 | [0 1 0 0 0 1 1 1 0 0] | no change |
 |  173 | nOiSe            |     21 | [0 0 0 1 0 2 0 1 0 1] | no change |
-|  174 | BANHAMMER Gaara  |     21 | [0 0 1 0 1 1 0 0 0 2] | no change |
-|  175 | zericu           |     21 | [0 0 1 0 1 0 0 1 2 0] | no change |
-|  176 | TEA5URED :: VITO |     21 | [0 1 0 0 0 1 1 1 0 0] | no change |
-|  177 | deadboy          |     20 | [0 1 0 0 1 0 0 1 1 0] | no change |
+|  174 | IzNoGoD          |     21 | [0 0 0 0 1 3 0 0 0 0] | no change |
+|  175 | Kawabunga        |     21 | [0 1 0 0 0 1 1 0 1 1] | no change |
+|  176 | REDsherpa        |     21 | [0 0 0 0 1 1 1 2 0 0] | no change |
+|  177 | 1.3              |     20 | [0 0 1 0 1 0 0 0 1 4] | no change |
 |  178 | Hamutarto        |     20 | [0 0 0 0 1 0 2 2 0 0] | no change |
-|  179 | Kyle Rittenhouse |     20 | [0 0 1 1 0 1 0 0 0 0] | no change |
-|  180 | JHFan145         |  - ->     20 |  [0 0 0 1 0 2 0 1 0 0] | new in top      |
-|  181 | Ragnar           |     20 | [0 0 0 1 0 0 1 3 0 0] | no change |
-|  182 | eddist           |     20 | [2 0 0 0 0 0 0 0 0 0] | no change |
+|  179 | JHFan145         |     20 | [0 0 0 1 0 2 0 1 0 0] | no change |
+|  180 | vargasz          |     20 | [0 1 0 0 0 1 0 2 0 0] | no change |
+|  181 | eddist           |     20 | [2 0 0 0 0 0 0 0 0 0] | no change |
+|  182 | linox            |     20 | [0 0 0 0 2 1 0 1 0 0] | no change |
 |  183 | Heim             |     20 | [0 0 0 2 0 0 0 2 0 0] | no change |
-|  184 | 1.3              |     20 | [0 0 1 0 1 0 0 0 1 4] | no change |
-|  185 | linox            |     20 | [0 0 0 0 2 1 0 1 0 0] | no change |
-|  186 | vargasz          |     20 | [0 1 0 0 0 1 0 2 0 0] | no change |
+|  184 | Kyle Rittenhouse |     20 | [0 0 1 1 0 1 0 0 0 0] | no change |
+|  185 | deadboy          |     20 | [0 1 0 0 1 0 0 1 1 0] | no change |
+|  186 | Ragnar           |     20 | [0 0 0 1 0 0 1 3 0 0] | no change |
 |  187 | brian.           |     19 | [1 1 0 0 0 0 0 0 0 0] | no change |
 |  188 | ludwig?          |     19 | [0 0 0 0 1 0 1 2 1 1] | no change |
 |  189 | impoSSibLee      |     19 | [0 0 0 1 0 1 1 0 1 1] | no change |
-|  190 | TEA5URED :: ATHANASIOU |     18 | [0 0 2 0 0 0 0 0 1 0] | no change |
-|  191 | sintax           |     18 | [0 1 0 0 1 0 0 1 0 0] | no change |
-|  192 | Mystery          |     18 | [0 0 2 0 0 0 0 0 1 0] | no change |
-|  193 | VaginaThor       |     18 | [0 0 0 1 0 0 2 1 0 0] | no change |
-|  194 | ZaX              |     18 | [0 0 0 0 0 1 1 1 2 2] | no change |
-|  195 | STOMPDOWNKILLA   |     18 | [0 1 0 0 1 0 0 1 0 0] | no change |
-|  196 | jeno             |     17 | [0 1 0 0 1 0 0 0 1 0] | no change |
-|  197 | Verbatim         |     17 | [0 0 0 2 0 0 0 0 1 1] | no change |
-|  198 | LanMyIn The Bed  |     17 | [0 0 1 0 1 0 0 0 1 1] | no change |
-|  199 | ratemap 0        |     17 | [0 0 0 0 2 0 1 0 0 1] | no change |
-|  200 | Elite            |     17 | [0 1 1 0 0 0 0 0 0 0] | no change |
-|  201 | skruzi           |     16 | [0 0 0 0 0 2 0 1 1 1] | no change |
-|  202 | Aubrey           |     16 | [0 1 0 0 1 0 0 0 0 1] | no change |
-|  203 | Bosco            |     16 | [0 0 0 1 0 0 1 0 1 3] | no change |
-|  204 | Westy            |     16 | [0 0 1 0 0 1 0 1 0 0] | no change |
-|  205 | Pauli            |     16 | [0 1 0 0 0 1 0 0 0 2] | no change |
-|  206 | soz4haxBlabzi    |     16 | [0 0 0 1 0 1 0 0 2 0] | no change |
-|  207 | Rust             |     16 | [0 0 0 0 2 0 0 1 0 1] | no change |
-|  208 | leo.             |     16 | [0 0 0 1 0 0 0 2 1 1] | no change |
-|  209 | fuller           |     16 | [0 1 0 1 0 0 0 0 0 0] | no change |
-|  210 | JHFan604         |     15 | [0 1 0 0 1 0 0 0 0 0] | no change |
-|  211 | Revans vargasz   |     15 | [0 0 0 0 1 0 1 1 0 2] | no change |
-|  212 | Kisfiu           |     15 | [0 1 0 0 1 0 0 0 0 0] | no change |
-|  213 | NF               |     15 | [0 0 0 0 1 1 0 1 0 1] | no change |
-|  214 | Pat^FPS          |     15 | [0 1 0 0 0 0 1 0 1 0] | no change |
-|  215 | aids             |     15 | [0 0 0 1 0 0 2 0 0 0] | no change |
-|  216 | ^0MaGGoT         |     15 | [0 0 0 1 1 0 0 0 1 0] | no change |
-|  217 | help             |     15 | [0 0 0 0 1 0 2 0 0 1] | no change |
-|  218 | MIT              |     15 | [0 0 0 0 0 0 2 1 1 2] | no change |
+|  190 | Mystery          |     18 | [0 0 2 0 0 0 0 0 1 0] | no change |
+|  191 | VaginaThor       |     18 | [0 0 0 1 0 0 2 1 0 0] | no change |
+|  192 | ZaX              |     18 | [0 0 0 0 0 1 1 1 2 2] | no change |
+|  193 | TEA5URED :: ATHANASIOU |     18 | [0 0 2 0 0 0 0 0 1 0] | no change |
+|  194 | STOMPDOWNKILLA   |     18 | [0 1 0 0 1 0 0 1 0 0] | no change |
+|  195 | sintax           |     18 | [0 1 0 0 1 0 0 1 0 0] | no change |
+|  196 | Verbatim         |     17 | [0 0 0 2 0 0 0 0 1 1] | no change |
+|  197 | Elite            |     17 | [0 1 1 0 0 0 0 0 0 0] | no change |
+|  198 | ratemap 0        |     17 | [0 0 0 0 2 0 1 0 0 1] | no change |
+|  199 | jeno             |     17 | [0 1 0 0 1 0 0 0 1 0] | no change |
+|  200 | LanMyIn The Bed  |     17 | [0 0 1 0 1 0 0 0 1 1] | no change |
+|  201 | Rust             |     16 | [0 0 0 0 2 0 0 1 0 1] | no change |
+|  202 | Westy            |     16 | [0 0 1 0 0 1 0 1 0 0] | no change |
+|  203 | Pauli            |     16 | [0 1 0 0 0 1 0 0 0 2] | no change |
+|  204 | Bosco            |     16 | [0 0 0 1 0 0 1 0 1 3] | no change |
+|  205 | soz4haxBlabzi    |     16 | [0 0 0 1 0 1 0 0 2 0] | no change |
+|  206 | skruzi           |     16 | [0 0 0 0 0 2 0 1 1 1] | no change |
+|  207 | Aubrey           |     16 | [0 1 0 0 1 0 0 0 0 1] | no change |
+|  208 | fuller           |     16 | [0 1 0 1 0 0 0 0 0 0] | no change |
+|  209 | leo.             |     16 | [0 0 0 1 0 0 0 2 1 1] | no change |
+|  210 | help             |     15 | [0 0 0 0 1 0 2 0 0 1] | no change |
+|  211 | NF               |     15 | [0 0 0 0 1 1 0 1 0 1] | no change |
+|  212 | aids             |     15 | [0 0 0 1 0 0 2 0 0 0] | no change |
+|  213 | MIT              |     15 | [0 0 0 0 0 0 2 1 1 2] | no change |
+|  214 | ^0MaGGoT         |     15 | [0 0 0 1 1 0 0 0 1 0] | no change |
+|  215 | KLTxEy           |     15 | [0 1 0 0 1 0 0 0 0 0] | no change |
+|  216 | Kisfiu           |     15 | [0 1 0 0 1 0 0 0 0 0] | no change |
+|  217 | JHFan604         |     15 | [0 1 0 0 1 0 0 0 0 0] | no change |
+|  218 | Revans vargasz   |     15 | [0 0 0 0 1 0 1 1 0 2] | no change |
 |  219 | OuLa             |     15 | [0 1 0 0 1 0 0 0 0 0] | no change |
-|  220 | KLTxEy           |     15 | [0 1 0 0 1 0 0 0 0 0] | no change |
-|  221 | kiraj            |     14 | [0 0 0 1 0 0 0 2 0 1] | no change |
-|  222 | Kevin            |     14 | [0 0 0 0 0 2 0 0 2 0] | no change |
-|  223 | ^ImmortalJumpers.dRiO |     14 | [0 0 1 0 0 1 0 0 0 1] | no change |
-|  224 | csipesz          |     14 | [0 1 0 0 0 0 0 1 1 0] | no change |
-|  225 | UPSHEPZ          |     14 | [0 0 0 0 0 0 1 3 0 1] | no change |
-|  226 | TEAMMATE  GAMEBOY? |     14 | [0 0 0 1 1 0 0 0 0 1] | no change |
-|  227 | Mousinged x freax. |     14 | [0 0 0 1 0 0 0 1 1 2] | no change |
-|  228 | Jump4LifeBaSeM   |     14 | [0 1 0 0 0 0 1 0 0 1] | no change |
-|  229 | sly4561          |     14 | [0 0 1 0 0 0 0 2 0 0] | no change |
-|  230 | V1P3RRR          |     14 | [0 0 1 0 1 0 0 0 0 0] | no change |
-|  231 | Allos            |     14 | [0 0 0 1 0 0 1 1 0 0] | no change |
-|  232 | Ar1u5            |     14 | [0 1 0 0 0 1 0 0 0 0] | no change |
-|  233 | loXe             |     14 | [0 0 0 0 1 1 0 1 0 0] | no change |
-|  234 | Solar Beam       |     14 | [0 0 0 0 0 1 1 1 1 0] | no change |
-|  235 | Jesse James      |     13 | [0 1 0 0 0 0 1 0 0 0] | no change |
-|  236 | Popsi            |     13 | [0 0 1 0 0 0 1 0 0 1] | no change |
-|  237 | peter33          |     13 | [0 1 0 0 0 0 1 0 0 0] | no change |
-|  238 | asdasdsda        |     13 | [0 1 0 0 0 0 1 0 0 0] | no change |
-|  239 | swen             |     13 | [0 0 0 1 1 0 0 0 0 0] | no change |
-|  240 | Xav1             |     13 | [0 0 0 0 2 0 0 0 0 1] | no change |
-|  241 | endless grind    |     13 | [0 0 0 0 0 0 2 1 1 0] | no change |
-|  242 | low              |     13 | [0 0 1 0 0 1 0 0 0 0] | no change |
+|  220 | Pat^FPS          |     15 | [0 1 0 0 0 0 1 0 1 0] | no change |
+|  221 | loXe             |     14 | [0 0 0 0 1 1 0 1 0 0] | no change |
+|  222 | Solar Beam       |     14 | [0 0 0 0 0 1 1 1 1 0] | no change |
+|  223 | Allos            |     14 | [0 0 0 1 0 0 1 1 0 0] | no change |
+|  224 | sly4561          |     14 | [0 0 1 0 0 0 0 2 0 0] | no change |
+|  225 | Jump4LifeBaSeM   |     14 | [0 1 0 0 0 0 1 0 0 1] | no change |
+|  226 | UPSHEPZ          |     14 | [0 0 0 0 0 0 1 3 0 1] | no change |
+|  227 | Ar1u5            |     14 | [0 1 0 0 0 1 0 0 0 0] | no change |
+|  228 | TEAMMATE  GAMEBOY? |     14 | [0 0 0 1 1 0 0 0 0 1] | no change |
+|  229 | V1P3RRR          |     14 | [0 0 1 0 1 0 0 0 0 0] | no change |
+|  230 | ^ImmortalJumpers.dRiO |     14 | [0 0 1 0 0 1 0 0 0 1] | no change |
+|  231 | csipesz          |     14 | [0 1 0 0 0 0 0 1 1 0] | no change |
+|  232 | kiraj            |     14 | [0 0 0 1 0 0 0 2 0 1] | no change |
+|  233 | Mousinged x freax. |     14 | [0 0 0 1 0 0 0 1 1 2] | no change |
+|  234 | Kevin            |     14 | [0 0 0 0 0 2 0 0 2 0] | no change |
+|  235 | Xav1             |     13 | [0 0 0 0 2 0 0 0 0 1] | no change |
+|  236 | low              |     13 | [0 0 1 0 0 1 0 0 0 0] | no change |
+|  237 | endless grind    |     13 | [0 0 0 0 0 0 2 1 1 0] | no change |
+|  238 | Popsi            |     13 | [0 0 1 0 0 0 1 0 0 1] | no change |
+|  239 | peter33          |     13 | [0 1 0 0 0 0 1 0 0 0] | no change |
+|  240 | swen             |     13 | [0 0 0 1 1 0 0 0 0 0] | no change |
+|  241 | asdasdsda        |     13 | [0 1 0 0 0 0 1 0 0 0] | no change |
+|  242 | Jesse James      |     13 | [0 1 0 0 0 0 1 0 0 0] | no change |
 |  243 | xX1Xx            |     13 | [0 0 0 0 1 1 0 0 0 2] | no change |
-|  244 | un1ty eZ1O..     |     12 | [0 1 0 0 0 0 0 1 0 0] | no change |
-|  245 | Waar             |     12 | [0 0 0 0 0 1 0 1 2 0] | no change |
-|  246 | BooK of RA       |     12 | [0 0 0 1 0 1 0 0 0 0] | no change |
-|  247 | Hubba Bubba      |     12 | [0 0 0 0 1 0 1 0 1 0] | no change |
-|  248 | yellow           |     12 | [0 0 0 1 0 1 0 0 0 0] | no change |
-|  249 | DSAASDAD         |     12 | [0 0 1 0 0 0 1 0 0 0] | no change |
-|  250 | Matyizom         |     11 | [1 0 0 0 0 0 0 0 0 1] | no change |
-|  251 | crow             |     11 | [0 0 0 1 0 0 0 1 0 1] | no change |
-|  252 | KappaSquad febo  |     11 | [0 0 0 1 0 0 1 0 0 0] | no change |
-|  253 | bandika          |     11 | [0 0 1 0 0 0 0 1 0 0] | no change |
-|  254 | washed up        |     11 | [0 0 0 0 1 1 0 0 0 0] | no change |
-|  255 | RESSi            |     11 | [0 0 0 1 0 0 1 0 0 0] | no change |
-|  256 | ^Andrej          |     11 | [0 1 0 0 0 0 0 0 1 0] | no change |
-|  257 | Hornet           |     11 | [0 0 0 0 0 0 2 0 1 1] | no change |
-|  258 | daGaara          |     11 | [0 0 0 0 1 1 0 0 0 0] | no change |
-|  259 | WONDERFUL artis  |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|  260 | Srna             |     10 | [0 0 0 0 1 0 0 0 1 2] | no change |
-|  261 | veseli rudi      |     10 | [0 0 0 0 1 0 1 0 0 0] | no change |
-|  262 | COR27 steelseries DwX? |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|  263 | JHFan309         |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|  264 | ikuminusz        |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|  265 | SonicFox         |     10 | [0 0 0 0 0 0 1 2 0 0] | no change |
-|  266 | luck is on my side |     10 | [0 0 0 0 0 2 0 0 0 0] | no change |
-|  267 | JNTY             |     10 | [0 1 0 0 0 0 0 0 0 1] | no change |
-|  268 | Ownchi           |     10 | [0 0 0 0 0 1 1 0 0 1] | no change |
-|  269 | idiot2482nade:   |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|  270 | pummel.coach     |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|  271 | VeriaN           |     10 | [0 0 0 0 1 0 1 0 0 0] | no change |
+|  244 | Waar             |     12 | [0 0 0 0 0 1 0 1 2 0] | no change |
+|  245 | BooK of RA       |     12 | [0 0 0 1 0 1 0 0 0 0] | no change |
+|  246 | Hubba Bubba      |     12 | [0 0 0 0 1 0 1 0 1 0] | no change |
+|  247 | un1ty eZ1O..     |     12 | [0 1 0 0 0 0 0 1 0 0] | no change |
+|  248 | DSAASDAD         |     12 | [0 0 1 0 0 0 1 0 0 0] | no change |
+|  249 | yellow           |     12 | [0 0 0 1 0 1 0 0 0 0] | no change |
+|  250 | daGaara          |     11 | [0 0 0 0 1 1 0 0 0 0] | no change |
+|  251 | Hornet           |     11 | [0 0 0 0 0 0 2 0 1 1] | no change |
+|  252 | washed up        |     11 | [0 0 0 0 1 1 0 0 0 0] | no change |
+|  253 | crow             |     11 | [0 0 0 1 0 0 0 1 0 1] | no change |
+|  254 | RESSi            |     11 | [0 0 0 1 0 0 1 0 0 0] | no change |
+|  255 | ^Andrej          |     11 | [0 1 0 0 0 0 0 0 1 0] | no change |
+|  256 | KappaSquad febo  |     11 | [0 0 0 1 0 0 1 0 0 0] | no change |
+|  257 | Matyizom         |     11 | [1 0 0 0 0 0 0 0 0 1] | no change |
+|  258 | bandika          |     11 | [0 0 1 0 0 0 0 1 0 0] | no change |
+|  259 | Srna             |     10 | [0 0 0 0 1 0 0 0 1 2] | no change |
+|  260 | StrafedGaming   Fibo |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
+|  261 | IceBlitZ         |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
+|  262 | pummel.coach     |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
+|  263 | Dutchie          |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
+|  264 | luck is on my side |     10 | [0 0 0 0 0 2 0 0 0 0] | no change |
+|  265 | WONDERFUL artis  |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
+|  266 | idiot2482nade:   |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
+|  267 | 8sd8sdshift      |     10 | [0 0 0 0 0 0 2 0 1 0] | no change |
+|  268 | nnnnnnnnnnnn     |     10 | [0 0 0 0 1 0 1 0 0 0] | no change |
+|  269 | JNTY             |     10 | [0 1 0 0 0 0 0 0 0 1] | no change |
+|  270 | VeriaN           |     10 | [0 0 0 0 1 0 1 0 0 0] | no change |
+|  271 | MiniCsiki        |     10 | [0 0 0 1 0 0 0 0 1 1] | no change |
 |  272 | calum            |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|  273 | 8sd8sdshift      |     10 | [0 0 0 0 0 0 2 0 1 0] | no change |
-|  274 | MiniCsiki        |     10 | [0 0 0 1 0 0 0 0 1 1] | no change |
-|  275 | Dutchie          |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|  276 | Kayaba Akihiko   |     10 | [0 0 0 0 1 0 1 0 0 0] | no change |
-|  277 | aweqecko         |     10 | [0 0 0 0 1 0 0 1 0 1] | no change |
-|  278 | spro             |     10 | [0 0 0 1 0 0 0 1 0 0] | no change |
-|  279 | pxchee           |     10 | [0 0 0 1 0 0 0 0 1 1] | no change |
-|  280 | Doxi             |     10 | [0 0 0 0 0 0 2 0 1 0] | no change |
-|  281 | kriszone         |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|  282 | aloha            |     10 | [0 0 0 0 0 0 0 2 2 0] | no change |
-|  283 | Ember            |     10 | [0 0 1 0 0 0 0 0 1 0] | no change |
-|  284 | Statinopia       |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|  285 | Capocannoniere   |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|  286 | IceBlitZ         |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|  287 | StrafedGaming   Fibo |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|  288 | nnnnnnnnnnnn     |     10 | [0 0 0 0 1 0 1 0 0 0] | no change |
-|  289 | mess/            |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  290 | almost adult     |      9 | [0 0 0 0 0 1 0 0 1 2] | no change |
-|  291 | EpCandyflip      |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  292 | ReD              |      9 | [0 0 0 0 0 0 0 1 3 0] | no change |
-|  293 | DwiZor:          |      9 | [0 0 0 0 0 1 1 0 0 0] | no change |
-|  294 | hEN              |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  295 | BlueJay          |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  296 | OUTLAWPuissant   |      9 | [0 0 0 1 0 0 0 0 1 0] | no change |
-|  297 | busko            |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  298 | ^ImmortalJumpers.Greg |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  299 | Legalized///Dekkesz |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  300 | i&39;m so sorry  |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  301 | kurwicaa         |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  302 | HackErPro&&1     |      9 | [0 0 1 0 0 0 0 0 0 1] | no change |
-|  303 | JHFan110         |      9 | [0 0 1 0 0 0 0 0 0 1] | no change |
-|  304 | IkuMinuS         |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  305 | watter           |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  306 | krilnik          |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  307 | JumpersHeavenFan171 |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  308 | Alex             |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  309 | &39;Sloveniateam.viseeek |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  310 | hoPe             |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  311 | Zozo             |      9 | [0 0 0 0 0 1 1 0 0 0] | no change |
-|  312 | rednexx          |      9 | [0 0 0 0 0 1 0 1 0 1] | no change |
-|  313 | Szaxaa           |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  314 | mouSe            |      9 | [0 0 0 0 0 0 1 1 0 2] | no change |
-|  315 | ariana&39;       |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  316 | ^mr.sts          |      9 | [0 0 0 0 0 1 0 1 0 1] | no change |
-|  317 | Touch p a d e rtoxXxic |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  318 | hoek             |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  319 | JHFan660         |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  320 | 1Day2Die         |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  321 | Skipper          |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  322 | Free             |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  323 | ItsNotGood       |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  324 | HunYoPro         |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
-|  325 | shadY            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  273 | Ember            |     10 | [0 0 1 0 0 0 0 0 1 0] | no change |
+|  274 | spro             |     10 | [0 0 0 1 0 0 0 1 0 0] | no change |
+|  275 | JHFan309         |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
+|  276 | Statinopia       |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
+|  277 | aloha            |     10 | [0 0 0 0 0 0 0 2 2 0] | no change |
+|  278 | SonicFox         |     10 | [0 0 0 0 0 0 1 2 0 0] | no change |
+|  279 | Doxi             |     10 | [0 0 0 0 0 0 2 0 1 0] | no change |
+|  280 | Ownchi           |     10 | [0 0 0 0 0 1 1 0 0 1] | no change |
+|  281 | veseli rudi      |     10 | [0 0 0 0 1 0 1 0 0 0] | no change |
+|  282 | Capocannoniere   |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
+|  283 | ikuminusz        |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
+|  284 | aweqecko         |     10 | [0 0 0 0 1 0 0 1 0 1] | no change |
+|  285 | pxchee           |     10 | [0 0 0 1 0 0 0 0 1 1] | no change |
+|  286 | kriszone         |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
+|  287 | Kayaba Akihiko   |     10 | [0 0 0 0 1 0 1 0 0 0] | no change |
+|  288 | COR27 steelseries DwX? |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
+|  289 | &39;Sloveniateam.viseeek |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  290 | mess/            |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  291 | DwiZor:          |      9 | [0 0 0 0 0 1 1 0 0 0] | no change |
+|  292 | EpCandyflip      |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  293 | Zozo             |      9 | [0 0 0 0 0 1 1 0 0 0] | no change |
+|  294 | mouSe            |      9 | [0 0 0 0 0 0 1 1 0 2] | no change |
+|  295 | busko            |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  296 | krilnik          |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  297 | ReD              |      9 | [0 0 0 0 0 0 0 1 3 0] | no change |
+|  298 | kurwicaa         |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  299 | rednexx          |      9 | [0 0 0 0 0 1 0 1 0 1] | no change |
+|  300 | BlueJay          |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  301 | ^ImmortalJumpers.Greg |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  302 | ^mr.sts          |      9 | [0 0 0 0 0 1 0 1 0 1] | no change |
+|  303 | Szaxaa           |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  304 | OUTLAWPuissant   |      9 | [0 0 0 1 0 0 0 0 1 0] | no change |
+|  305 | hEN              |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  306 | HackErPro&&1     |      9 | [0 0 1 0 0 0 0 0 0 1] | no change |
+|  307 | ariana&39;       |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  308 | watter           |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  309 | Alex             |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  310 | almost adult     |      9 | [0 0 0 0 0 1 0 0 1 2] | no change |
+|  311 | i&39;m so sorry  |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  312 | JHFan110         |      9 | [0 0 1 0 0 0 0 0 0 1] | no change |
+|  313 | JumpersHeavenFan171 |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  314 | hoPe             |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  315 | Legalized///Dekkesz |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  316 | IkuMinuS         |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  317 | powerstims       |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  318 | shadY            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  319 | NightfurY        |      8 | [0 0 0 1 0 0 0 0 0 1] | no change |
+|  320 | Whip$            |      8 | [0 0 0 0 0 0 1 1 0 1] | no change |
+|  321 | ZAFER            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  322 | hoek             |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  323 | JHFan660         |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  324 | Ace7             |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  325 | Brennt           |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
 |  326 | Geek Vape        |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  327 | powerstims       |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  328 | Lana             |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  329 | asddasdasdasdas  |      8 | [0 0 0 0 0 0 2 0 0 0] | no change |
-|  330 | &39;Sloveniateam.JaGaa |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  331 | UPKnifehim       |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  332 | JHFan597         |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  333 | Kun              |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
-|  334 | Moerman          |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
-|  335 | Brennt           |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  336 | JHFan688         |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  337 | ponco            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  338 | Daniel           |      8 | [0 0 0 0 0 0 2 0 0 0] | no change |
-|  339 | L1DER            |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
-|  340 | B4lnt            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  341 | slabness         |      8 | [0 0 0 1 0 0 0 0 0 1] | no change |
-|  342 | rewx             |      8 | [0 0 0 0 0 1 0 0 1 1] | no change |
-|  343 | Whip$            |      8 | [0 0 0 0 0 0 1 1 0 1] | no change |
-|  344 | ZAFER            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  345 | Ace7             |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  346 | NightfurY        |      8 | [0 0 0 1 0 0 0 0 0 1] | no change |
-|  347 | Narancs          |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  348 | Haxer            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  349 | AranyparasztLeves |      7 | [0 0 0 0 1 0 0 0 0 1] | no change |
-|  350 | Spokzz^^         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  351 | gib              |      7 | [0 0 0 0 0 1 0 0 0 2] | no change |
-|  352 | M1kKe            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  353 | nendecrew TOPinka. |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
-|  354 | JHFan388         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  355 | joinTka          |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
-|  356 | who is this guy? |      7 | [0 0 0 0 1 0 0 0 0 1] | no change |
-|  357 | Nau              |      7 | [0 0 0 0 0 0 0 2 0 1] | no change |
-|  358 | CRIMINAL         |      7 | [0 0 0 0 1 0 0 0 0 1] | no change |
-|  359 | Tomazek          |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
-|  360 | AmBB...          |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  361 | Paradiseee       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  362 | SnoopY . schlupyy |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
-|  363 | Szabee           |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  327 | Skipper          |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  328 | slabness         |      8 | [0 0 0 1 0 0 0 0 0 1] | no change |
+|  329 | Touch p a d e rtoxXxic |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  330 | B4lnt            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  331 | L1DER            |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
+|  332 | HunYoPro         |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
+|  333 | &39;Sloveniateam.JaGaa |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  334 | Lana             |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  335 | rewx             |      8 | [0 0 0 0 0 1 0 0 1 1] | no change |
+|  336 | asddasdasdasdas  |      8 | [0 0 0 0 0 0 2 0 0 0] | no change |
+|  337 | Free             |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  338 | Moerman          |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
+|  339 | 1Day2Die         |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  340 | JHFan597         |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  341 | Kun              |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
+|  342 | JHFan688         |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  343 | Narancs          |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  344 | Daniel           |      8 | [0 0 0 0 0 0 2 0 0 0] | no change |
+|  345 | UPKnifehim       |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  346 | ponco            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  347 | ItsNotGood       |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  348 | M1kKe            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  349 | JHFan120         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  350 | .vari            |      7 | [0 0 0 0 1 0 0 0 0 1] | no change |
+|  351 | AranyparasztLeves |      7 | [0 0 0 0 1 0 0 0 0 1] | no change |
+|  352 | Tomazek          |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  353 | :D:D:D           |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
+|  354 | kisFaken         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  355 | Haxer            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  356 | ^4               |      7 | [0 0 0 0 0 0 0 2 0 1] | no change |
+|  357 | junior           |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  358 | Avengers         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  359 |  CareKajze       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  360 | nendecrew TOPinka. |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  361 | SnoopY . schlupyy |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
+|  362 | JHFan388         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  363 | CRIMINAL         |      7 | [0 0 0 0 1 0 0 0 0 1] | no change |
 |  364 | Anon1mus         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  365 | .vari            |      7 | [0 0 0 0 1 0 0 0 0 1] | no change |
-|  366 | Faramier13       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  367 | PUSSY .. 1Bzen   |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  368 | ^4               |      7 | [0 0 0 0 0 0 0 2 0 1] | no change |
-|  369 | wanna b          |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  370 | Avengers         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  371 | ChrissRush       |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
-|  372 |  CareKajze       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  373 | JHFan120         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  374 | AlexNo sound     |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
-|  375 | :D:D:D           |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
-|  376 | kisFaken         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  377 | WELOVEITAL Kuno  |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
-|  378 | JHFan405         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  379 | angri biga nigga |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  380 | junior           |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  381 | Je boy Arazal    |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
-|  382 | JumpersHeavenFan |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  383 | Bryan            |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  384 | sonycek          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  385 | whozty           |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  386 | justanoldplayer  |      6 | [0 0 0 0 0 0 0 2 0 0] | no change |
-|  387 | lupin            |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
-|  388 | Spike            |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  389 | KOCKASFULUNYUL   |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  390 | c0ldfire         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  365 | Spokzz^^         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  366 | angri biga nigga |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  367 | who is this guy? |      7 | [0 0 0 0 1 0 0 0 0 1] | no change |
+|  368 | gib              |      7 | [0 0 0 0 0 1 0 0 0 2] | no change |
+|  369 | AlexNo sound     |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  370 | JHFan405         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  371 | Paradiseee       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  372 | PUSSY .. 1Bzen   |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  373 | WELOVEITAL Kuno  |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  374 | Faramier13       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  375 | AmBB...          |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  376 | Szabee           |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  377 | joinTka          |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  378 | Nau              |      7 | [0 0 0 0 0 0 0 2 0 1] | no change |
+|  379 | wanna b          |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  380 | ChrissRush       |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  381 | ATTACUS king tangk1 |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  382 | MattyPunkCz      |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
+|  383 | JHFan501         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  384 | Best :3          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  385 | Csuliii&39;      |      6 | [0 0 0 0 0 0 0 2 0 0] | no change |
+|  386 | rozbijac         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  387 | KOCKASFULUNYUL   |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  388 | JHFan836         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  389 | DICAST: RULES OF CHAOS |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  390 | Paranorm.        |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
 |  391 | empo 1           |      6 | [0 0 0 0 0 0 0 1 1 1] | no change |
 |  392 | nendecrew Baket. |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  393 | marijoto         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  394 | aLjoss&39;       |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  395 | bukottdiak       |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  396 | rezil            |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
-|  397 | JHFan152         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  398 | uwu              |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  399 | l&39;bron        |      6 | [0 0 0 0 0 0 1 0 0 2] | no change |
-|  400 | Best :3          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  401 | MattyPunkCz      |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
-|  402 | spag the runnozor |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  403 | pirE:            |      6 | [0 0 0 0 0 0 0 2 0 0] | no change |
-|  404 | Bimbrownik z War$zawy : |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  405 | Csuliii&39;      |      6 | [0 0 0 0 0 0 0 2 0 0] | no change |
-|  406 | JHFan501         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  407 | ATTACUS king tangk1 |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  408 | Paranorm.        |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  409 | xavio .          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  410 | JHFan836         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  411 | LeGenD           |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  412 | Neogranormon.    |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  413 |                  |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  414 | DICAST: RULES OF CHAOS |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  415 | Blue.            |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  416 | JumPR28          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  417 | rozbijac         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  418 | Tona             |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  419 | WARNING          |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
-|  420 | Sumy             |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  421 | OUTOFCONTET DON&39;T CRY, |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  422 | freax.           |      5 | [0 0 0 0 0 0 1 0 0 1] | no change |
-|  423 | BSSHOOWTIME      |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  424 | rimza            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  425 | Shade            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  426 | wzy              |      5 | [0 0 0 0 0 0 0 1 1 0] | no change |
-|  427 | Aha              |      5 | [0 0 0 0 0 0 0 1 0 2] | no change |
-|  428 | Babo&39;         |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  429 | nehyzo           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  430 | ^^K^^uker&39;    |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  431 | Fantasy&39;IYmmexD |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  432 | NanoCatMusic     |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  433 | Fox              |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  434 | ^ImmortalJumpers.NkY |      5 | [0 0 0 0 0 0 0 1 1 0] | no change |
-|  435 | JHFan816         |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  436 | name             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  393 | LeGenD           |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  394 | uwu              |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  395 | Bimbrownik z War$zawy : |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  396 | Tona             |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  397 | pirE:            |      6 | [0 0 0 0 0 0 0 2 0 0] | no change |
+|  398 | sonycek          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  399 |                  |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  400 | marijoto         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  401 | xavio .          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  402 | Je boy Arazal    |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
+|  403 | c0ldfire         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  404 | rezil            |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
+|  405 | aLjoss&39;       |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  406 | JumPR28          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  407 | Bryan            |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  408 | WARNING          |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
+|  409 | justanoldplayer  |      6 | [0 0 0 0 0 0 0 2 0 0] | no change |
+|  410 | l&39;bron        |      6 | [0 0 0 0 0 0 1 0 0 2] | no change |
+|  411 | JHFan152         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  412 | whozty           |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  413 | Sumy             |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  414 | JumpersHeavenFan |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  415 | lupin            |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
+|  416 | Blue.            |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  417 | Spike            |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  418 | spag the runnozor |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  419 | bukottdiak       |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  420 | Neogranormon.    |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  421 | Aha              |      5 | [0 0 0 0 0 0 0 1 0 2] | no change |
+|  422 | C10H15N  Speed   |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  423 | HdH^El Serpiente. |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  424 | ^ImmortalJumpers.NkY |      5 | [0 0 0 0 0 0 0 1 1 0] | no change |
+|  425 | name             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  426 | Shade            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  427 | nehyzo           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  428 | NanoCatMusic     |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  429 | kev              |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  430 | nubZ             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  431 | BSSHOOWTIME      |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  432 | . p A r k :      |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  433 | JHFan816         |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  434 | Fox              |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  435 | Babo&39;         |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  436 | Fantasy&39;IYmmexD |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
 |  437 | lemmiwinks       |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  438 | Mia. :           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  439 | R E K S I O?     |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  440 | nubZ             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  441 | Last $p4g        |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  442 | kev              |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  443 | dp               |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  444 | Gospin sin       |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  445 | . p A r k :      |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  446 | Jocex            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  447 | C10H15N  Speed   |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  448 | HdH^El Serpiente. |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  449 | YUSUF            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  450 | Black Sheep      |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  451 | elephant         |      4 | [0 0 0 0 0 0 0 0 2 0] | no change |
+|  438 | dp               |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  439 | Jocex            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  440 | freax.           |      5 | [0 0 0 0 0 0 1 0 0 1] | no change |
+|  441 | ^^K^^uker&39;    |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  442 | OUTOFCONTET DON&39;T CRY, |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  443 | Last $p4g        |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  444 | Mia. :           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  445 | R E K S I O?     |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  446 | rimza            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  447 | Gospin sin       |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  448 | wzy              |      5 | [0 0 0 0 0 0 0 1 1 0] | no change |
+|  449 | Zoom&&1          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  450 | proxizor         |      4 | [0 0 0 0 0 0 0 1 0 1] | no change |
+|  451 | Banana           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
 |  452 | oZXSir^Killalot  |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  453 | burgir           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  454 | mynameisknC      |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  453 | Spramo           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  454 | Magu$            |  - ->      4 |  [0 0 0 0 0 0 1 0 0 0] | new in top      |
 |  455 | end27            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  456 | hoodpope         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  457 | snkr             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  458 | Cefre            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  459 | HighTEKPuma      |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  460 | SIMPLE07  oup    |      4 | [0 0 0 0 0 0 0 0 2 0] | no change |
-|  461 | shtff            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  462 | Zoom&&1          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  463 | Riser?           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  464 | proxizor         |      4 | [0 0 0 0 0 0 0 1 0 1] | no change |
-|  465 | FlyzaNL          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  466 | hgtv             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  467 | Maiylo8          |      4 | [0 0 0 0 0 0 0 0 2 0] | no change |
-|  468 | Spramo           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  469 | Banana           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  470 | AloneWolf        |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  471 | AWascallyWabbit  |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  472 | LeKySs           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  473 | HellFish         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  474 | SOLAR            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  475 | K                |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  476 | Mima             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  477 | slippi           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  456 | elephant         |      4 | [0 0 0 0 0 0 0 0 2 0] | no change |
+|  457 | FlyzaNL          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  458 | SOLAR            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  459 | K                |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  460 | LeKySs           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  461 | Maiylo8          |      4 | [0 0 0 0 0 0 0 0 2 0] | no change |
+|  462 | YUSUF            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  463 | Black Sheep      |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  464 | Mima             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  465 | hgtv             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  466 | mynameisknC      |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  467 | Cefre            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  468 | AWascallyWabbit  |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  469 | SIMPLE07  oup    |      4 | [0 0 0 0 0 0 0 0 2 0] | no change |
+|  470 | hoodpope         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  471 | HellFish         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  472 | burgir           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  473 | AloneWolf        |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  474 | roxzz            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  475 | Riser?           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  476 | slippi           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  477 | shtff            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
 |  478 | luis.            |      4 | [0 0 0 0 0 0 0 1 0 1] | no change |
-|  479 | roxzz            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  480 | RhythmFlows      |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  481 | JHFan734         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  482 | alexzjeah.       |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  483 | 0                |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  484 | PumaTiny         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  485 | PRAYFORPARIS CEO |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  486 | Gorillaz.        |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  487 | Padis            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  488 | HAHA^^           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  489 | Fury             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  490 | bluzz            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  491 | ThornWhixenStar  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  492 | RWB law          |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
-|  493 | WNx.Dutchie      |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  494 | Molly.           |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
-|  495 | ErEzYoOn         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  496 | JHFan957         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  497 | tatataxiii       |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  498 | Kildal           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  499 | Sandra           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  500 | BABYRAGE ivan    |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  501 | BRO Leo          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  502 | ORAO eXtreme: 721 |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  503 | rare pepe        |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
-|  504 | h4x&&1LilFadda   |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  505 | x0beam.          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  506 | Danya            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  507 | s P i k e        |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  508 | GÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬ |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  509 | BOTMACHINE BULL  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  510 | p r o X i i..    |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  511 | n w3             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  512 | Get1x.           |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
-|  513 | G G G Moxzorv2   |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  514 | JHFan803         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  515 | mobydick         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  479 | HighTEKPuma      |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  480 | Fury             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  481 | BABYRAGE ivan    |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  482 | PRAYFORPARIS CEO |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  483 | RhythmFlows      |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  484 | Danya            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  485 | invyczeK.        |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  486 | Get1x.           |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
+|  487 | gaboreeX         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  488 | Monster Ripper   |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  489 | JHFan803         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  490 | neXus            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  491 | tatataxiii       |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  492 | cuggi1337        |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  493 | JHFan734         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  494 | PumaTiny         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  495 | BlzZzy...        |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  496 | 0x041E           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  497 | alexzjeah.       |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  498 | Padis            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  499 | BRO Leo          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  500 | Sandra           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  501 | Molly.           |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
+|  502 | WNx.Dutchie      |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  503 | GÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬ |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  504 | x0beam.          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  505 | Kildal           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  506 | JHFan725         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  507 | h4x&&1LilFadda   |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  508 | ORAO eXtreme: 721 |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  509 | RWB law          |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
+|  510 | JHFan957         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  511 | s P i k e        |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  512 | p r o X i i..    |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  513 | BOTMACHINE BULL  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  514 | Gorillaz.        |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  515 | n w3             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
 |  516 | PIDBULKUTYAK BALUSKA |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
-|  517 | Monster Ripper   |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  518 | invyczeK.        |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  519 | neXus            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  520 | BlzZzy...        |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  521 | &39;UP  Hazzie   |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  522 | JHFan725         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  523 | cuggi1337        |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  524 | 0x041E           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  525 | gaboreeX         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  526 | dopE.VelOoM&39;  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  527 | Bananko.         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  528 | Vini Junior      |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  529 | Farek bacsi      |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  530 | Not FroGz        |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  531 | blaadjtm         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  532 | KoveIrO ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢ |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  533 | bL. koko         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  534 | r1xye$$          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  535 | d O G z  multi   |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  536 | Mikeyyy          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  537 | majaba zmjr      |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  538 | xoxo             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  539 | ZESHAXN          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  540 | Touch            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  541 | Wheelchair jumper |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  542 | EcstaticEllectro |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  543 | ComadyHun        |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  544 | Artyx            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  545 | ToujaneJunak 952 |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  546 | MLeEnBoY         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  547 | =TR=B a $ O o O  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  548 | pigs             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  549 | h3h3             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  550 | Martin Books     |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  551 | h4x&&1Runner     |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  552 | Peter33          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  553 | JHFan809         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  554 | Caspa            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  555 | aviara.ro        |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  556 | remember no russian |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  557 | ne ne            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  558 | Cmen             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  559 | pkm4st3r         |      2 | [0 0 0 0 0 0 0 0 0 2] | no change |
+|  517 | bluzz            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  518 | mobydick         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  519 | G G G Moxzorv2   |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  520 | 0                |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  521 | ErEzYoOn         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  522 | ThornWhixenStar  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  523 | rare pepe        |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
+|  524 | &39;UP  Hazzie   |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  525 | HAHA^^           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  526 | ne ne            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  527 | Peter33          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  528 | remember no russian |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  529 | MLeEnBoY         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  530 | Daniii           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  531 | r1xye$$          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  532 | ComadyHun        |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  533 | shit             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  534 | HYBRiDWORX Ax3l  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  535 | xoxo             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  536 | pkm4st3r         |      2 | [0 0 0 0 0 0 0 0 0 2] | no change |
+|  537 | zsoldos          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  538 | niiiiiiiiccccceeee |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  539 | Cmen             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  540 | EcstaticEllectro |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  541 | Caspa            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  542 | h3h3             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  543 | aviara.ro        |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  544 | Wheelchair jumper |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  545 | Farek bacsi      |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  546 | ToujaneJunak 952 |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  547 | teslateam.net12  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  548 | JHFan809         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  549 | KoveIrO ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢ |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  550 | VAGU  DEOjE      |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  551 | Lain             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  552 | Touch            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  553 | Martin Books     |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  554 | majaba zmjr      |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  555 | BratokHR         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  556 | dopE.VelOoM&39;  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  557 | Switchbackojz    |      2 | [0 0 0 0 0 0 0 0 0 2] | no change |
+|  558 | ^Scent           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  559 | Artyx            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
 |  560 | Oisteri          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
 |  561 | TasInHUN.        |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  562 | VAGU  DEOjE      |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  563 | VelOoM&39;       |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  564 | BratokHR         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  565 | K3zZ...          |      2 | [0 0 0 0 0 0 0 0 0 2] | no change |
-|  566 | teslateam.net12  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  567 | TEK9 z0d         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  568 | shit             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  569 | Switchbackojz    |      2 | [0 0 0 0 0 0 0 0 0 2] | no change |
-|  570 | Daniii           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  571 | HYBRiDWORX Ax3l  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  572 | niiiiiiiiccccceeee |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  573 | ^Scent           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  574 | zsoldos          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  575 | Lain             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  576 | nogirlfriend     |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  577 | Shawn of the Dead |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  578 | Metasploit       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  579 | rybax            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  580 | Barret           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  581 | Balabula         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  582 | GerA             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  583 | BeniKe           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  584 | 1907             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  585 | Danny            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  586 | .v.              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  587 | azNber.          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  588 | szkrecsuan       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  589 | MelozokPill      |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  590 | ORAO AngeLceK    |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  591 | LakChiCh         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  592 | yimmy            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  593 | UnReal.SmokerZ/Stona |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  594 | ^Micur           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  595 | Resurrection skruzi |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  596 | /D.L./^ GhosT    |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  597 | kisFred          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  598 | Morvis           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  599 | JHFan554         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  600 | nismo            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  601 | prdele & Jahodas |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  602 | ^Tger            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  603 | szabi            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  604 | instagram  sijerkrisz |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  605 | MTK&39;apostoll  |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  606 | Tjeliep          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  607 | IMPACT njr11     |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  608 | Killx            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  609 | lamant1N         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  610 | rob              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  611 | InFerNo          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  612 | EESTI1Kaupo      |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  613 | Alexej           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  614 | MRX              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  615 | CODYY.           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  616 | blekicsen        |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  617 | lMartinl         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  618 | FrosT ShocK      |     20 -> 0     |    -    | removed from top |
+|  562 | Not FroGz        |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  563 | pigs             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  564 | bL. koko         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  565 | TEK9 z0d         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  566 | blaadjtm         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  567 | Bananko.         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  568 | nogirlfriend     |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  569 | h4x&&1Runner     |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  570 | VelOoM&39;       |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  571 | ZESHAXN          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  572 | Mikeyyy          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  573 | Shawn of the Dead |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  574 | K3zZ...          |      2 | [0 0 0 0 0 0 0 0 0 2] | no change |
+|  575 | =TR=B a $ O o O  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  576 | Vini Junior      |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  577 | d O G z  multi   |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  578 | prdele & Jahodas |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  579 | Tjeliep          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  580 | Metasploit       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  581 | InFerNo          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  582 | JHFan554         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  583 | MRX              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  584 | blekicsen        |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  585 | azNber.          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  586 | rob              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  587 | Alexej           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  588 | LakChiCh         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  589 | BeniKe           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  590 | 1907             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  591 | lMartinl         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  592 | CODYY.           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  593 | rybax            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  594 | GerA             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  595 | ^Tger            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  596 | lamant1N         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  597 | Barret           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  598 | Killx            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  599 | Morvis           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  600 | ^Micur           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  601 | Balabula         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  602 | instagram  sijerkrisz |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  603 | yimmy            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  604 | IMPACT njr11     |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  605 | nismo            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  606 | MelozokPill      |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  607 | szkrecsuan       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  608 | Danny            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  609 | szabi            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  610 | EESTI1Kaupo      |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  611 | UnReal.SmokerZ/Stona |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  612 | /D.L./^ GhosT    |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  613 | MTK&39;apostoll  |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  614 | ORAO AngeLceK    |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  615 | .v.              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  616 | Resurrection skruzi |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  617 | kisFred          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  618 | snkr             |      4 -> 0     |    -    | removed from top |
 
 
 ## FPS Category: 43
@@ -1351,49 +1349,49 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   25 | UnaRkW           |     79 | [6 1 1 0 0 0 0 0 1 0] | no change |
 |   26 | Jump4LifeBaSeM   |     78 | [0 3 2 2 1 1 0 1 3 1] | no change |
 |   27 | zeiir/           |     77 | [0 0 2 2 4 0 4 0 3 1] | no change |
-|   28 | un88x            |     75 | [0 4 2 2 1 0 0 1 0 0] | no change |
-|   29 | Roien            |     75 | [1 5 1 1 0 0 1 0 0 1] | no change |
-|   30 | UnReal.JumperZ/Trela |     75 | [3 3 2 0 0 0 0 0 1 0] | no change |
+|   28 | UnReal.JumperZ/Trela |     75 | [3 3 2 0 0 0 0 0 1 0] | no change |
+|   29 | un88x            |     75 | [0 4 2 2 1 0 0 1 0 0] | no change |
+|   30 | Roien            |     75 | [1 5 1 1 0 0 1 0 0 1] | no change |
 |   31 | Duck             |     66 | [1 1 4 2 0 0 0 0 0 1] | no change |
-|   32 | stym             |     59 | [0 0 0 1 4 3 2 1 1 0] | no change |
-|   33 | WEAREJUMPERS chaotic |     59 | [0 2 1 1 1 1 3 1 0 0] | no change |
-|   34 | MilkaaTHEgOd     |     57 | [0 1 3 1 2 1 0 0 0 0] | no change |
-|   35 | IzNoGoD          |     57 | [1 1 1 1 1 2 1 0 1 1] | no change |
-|   36 | Blade / Blade    |     57 | [0 2 2 1 0 1 2 1 0 0] | no change |
+|   32 | WEAREJUMPERS chaotic |     59 | [0 2 1 1 1 1 3 1 0 0] | no change |
+|   33 | stym             |     59 | [0 0 0 1 4 3 2 1 1 0] | no change |
+|   34 | Blade / Blade    |     57 | [0 2 2 1 0 1 2 1 0 0] | no change |
+|   35 | MilkaaTHEgOd     |     57 | [0 1 3 1 2 1 0 0 0 0] | no change |
+|   36 | IzNoGoD          |     57 | [1 1 1 1 1 2 1 0 1 1] | no change |
 |   37 | Mikro            |     55 | [1 1 0 2 0 2 2 1 0 1] | no change |
 |   38 | UnReal.JumperZ/Diggy |     54 | [0 3 1 1 0 1 0 1 2 0] | no change |
 |   39 | BlueJay          |     54 | [1 0 1 1 4 0 0 1 1 0] | no change |
 |   40 | Nergy.=          |     49 | [0 0 1 2 2 1 0 2 1 2] | no change |
-|   41 | Pauli            |     47 | [2 3 0 0 0 0 0 0 0 0] | no change |
-|   42 | Phylo            |     47 | [1 2 1 0 1 1 0 0 0 0] | no change |
+|   41 | Phylo            |     47 | [1 2 1 0 1 1 0 0 0 0] | no change |
+|   42 | Pauli            |     47 | [2 3 0 0 0 0 0 0 0 0] | no change |
 |   43 | pnk?             |     46 | [0 0 2 3 0 1 1 0 0 0] | no change |
 |   44 | Ragnar           |     41 | [0 1 0 0 1 3 2 1 0 0] | no change |
-|   45 | 20Reflexxx:D     |     39 | [1 0 0 0 1 2 1 1 2 2] | no change |
-|   46 | ^proTotype.      |     39 | [0 1 2 1 0 1 0 0 1 0] | no change |
+|   45 | ^proTotype.      |     39 | [0 1 2 1 0 1 0 0 1 0] | no change |
+|   46 | 20Reflexxx:D     |     39 | [1 0 0 0 1 2 1 1 2 2] | no change |
 |   47 | JHFan721         |     38 | [0 1 0 0 1 1 3 2 0 0] | no change |
-|   48 | Kadel            |     38 | [0 0 2 1 2 0 0 1 0 0] | no change |
-|   49 | Doxi             |     38 | [0 1 1 1 1 1 0 1 0 0] | no change |
+|   48 | Doxi             |     38 | [0 1 1 1 1 1 0 1 0 0] | no change |
+|   49 | Kadel            |     38 | [0 0 2 1 2 0 0 1 0 0] | no change |
 |   50 | Mystery          |     37 | [0 1 2 1 0 1 0 0 0 0] | no change |
 |   51 | unkoW            |     35 | [2 0 0 1 0 1 0 0 1 1] | no change |
-|   52 | UnReal.JumperZ/picajzl |     34 | [2 0 0 1 0 0 1 1 0 0] | no change |
-|   53 | wulf             |     34 | [1 1 0 0 1 1 1 0 0 0] | no change |
-|   54 | &39;Gemini       |     34 | [0 1 1 1 1 0 1 0 0 0] | no change |
+|   52 | wulf             |     34 | [1 1 0 0 1 1 1 0 0 0] | no change |
+|   53 | &39;Gemini       |     34 | [0 1 1 1 1 0 1 0 0 0] | no change |
+|   54 | UnReal.JumperZ/picajzl |     34 | [2 0 0 1 0 0 1 1 0 0] | no change |
 |   55 | oup^^            |     32 | [1 0 1 1 0 0 1 1 0 0] | no change |
 |   56 | Jump4Lifedcoy.   |     30 | [3 0 0 0 0 0 0 0 0 0] | no change |
 |   57 | OUTLAWLayla      |     30 | [0 0 0 1 2 1 0 1 1 1] | no change |
-|   58 | ShepZ            |     29 | [2 1 0 0 0 0 0 0 0 0] | no change |
+|   58 | TOTONESKOCIM:Dwinz |     29 | [0 0 0 2 1 1 1 0 0 0] | no change |
 |   59 | EpMate           |     29 | [2 1 0 0 0 0 0 0 0 0] | no change |
-|   60 | TOTONESKOCIM:Dwinz |     29 | [0 0 0 2 1 1 1 0 0 0] | no change |
-|   61 | blaadje/bl444jde/bjd/blade |     28 | [1 2 0 0 0 0 0 0 0 0] | no change |
-|   62 | Trickshot        |     28 | [1 2 0 0 0 0 0 0 0 0] | no change |
+|   60 | ShepZ            |     29 | [2 1 0 0 0 0 0 0 0 0] | no change |
+|   61 | Trickshot        |     28 | [1 2 0 0 0 0 0 0 0 0] | no change |
+|   62 | blaadje/bl444jde/bjd/blade |     28 | [1 2 0 0 0 0 0 0 0 0] | no change |
 |   63 | probably kubi    |     26 | [1 1 0 1 0 0 0 0 0 0] | no change |
 |   64 | phantasmagoria   |     26 | [0 0 1 0 1 0 1 2 0 2] | no change |
 |   65 | daskorun         |     25 | [1 1 0 0 1 0 0 0 0 0] | no change |
 |   66 | Legalized///Dekkesz |     24 | [0 0 1 2 0 0 0 0 0 2] | no change |
 |   67 | pitterer         |     24 | [0 0 0 2 0 0 0 2 2 0] | no change |
-|   68 | bluzz            |     23 | [0 0 0 2 0 1 0 0 2 0] | no change |
+|   68 | foliasok  kev    |     23 | [0 0 2 1 0 0 0 0 0 0] | no change |
 |   69 | Bloodhunter      |     23 | [0 0 1 0 0 1 0 3 0 1] | no change |
-|   70 | foliasok  kev    |     23 | [0 0 2 1 0 0 0 0 0 0] | no change |
+|   70 | bluzz            |     23 | [0 0 0 2 0 1 0 0 2 0] | no change |
 |   71 | mouSe            |     22 | [0 0 1 2 0 0 0 0 0 0] | no change |
 |   72 | KrifA            |     22 | [0 0 1 2 0 0 0 0 0 0] | no change |
 |   73 | &39;,&39; QrwAx &39;, |     20 | [0 0 2 0 0 0 0 1 0 1] | no change |
@@ -1404,166 +1402,166 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   78 | AranyparasztDeres |     18 | [0 2 0 0 0 0 0 0 0 0] | no change |
 |   79 | Martin           |     18 | [0 0 1 0 1 0 0 0 2 0] | no change |
 |   80 | KappaSquad febo  |     17 | [0 0 0 1 1 0 0 0 1 2] | no change |
-|   81 | ApLo             |     17 | [0 0 1 0 0 0 1 1 1 0] | no change |
-|   82 | Cego.            |     17 | [0 0 0 1 1 0 1 0 0 0] | no change |
-|   83 | MusTa            |     17 | [0 1 0 1 0 0 0 0 0 1] | no change |
-|   84 | ErEzYoOn         |     16 | [0 0 2 0 0 0 0 0 0 0] | no change |
-|   85 | leo.             |     16 | [0 0 0 0 1 1 1 0 0 1] | no change |
-|   86 | wawd x dezzii    |     16 | [0 0 0 1 1 0 0 1 0 0] | no change |
-|   87 | a7x.             |     16 | [0 0 0 0 0 1 2 0 1 1] | no change |
+|   81 | MusTa            |     17 | [0 1 0 1 0 0 0 0 0 1] | no change |
+|   82 | ApLo             |     17 | [0 0 1 0 0 0 1 1 1 0] | no change |
+|   83 | Cego.            |     17 | [0 0 0 1 1 0 1 0 0 0] | no change |
+|   84 | a7x.             |     16 | [0 0 0 0 0 1 2 0 1 1] | no change |
+|   85 | ErEzYoOn         |     16 | [0 0 2 0 0 0 0 0 0 0] | no change |
+|   86 | leo.             |     16 | [0 0 0 0 1 1 1 0 0 1] | no change |
+|   87 | wawd x dezzii    |     16 | [0 0 0 1 1 0 0 1 0 0] | no change |
 |   88 | pirE:            |     15 | [0 0 1 0 1 0 0 0 0 1] | no change |
-|   89 | Panda            |     15 | [0 1 0 0 1 0 0 0 0 0] | no change |
-|   90 | Kisfiu           |     15 | [0 0 0 1 0 0 0 2 0 2] | no change |
-|   91 | NanoCatMusic     |     15 | [0 0 0 0 1 1 0 1 0 1] | no change |
+|   89 | ^0MaGGoT         |     15 | [0 0 0 2 0 0 0 0 0 1] | no change |
+|   90 | Panda            |     15 | [0 1 0 0 1 0 0 0 0 0] | no change |
+|   91 | Kisfiu           |     15 | [0 0 0 1 0 0 0 2 0 2] | no change |
 |   92 | powerstims       |     15 | [0 0 1 1 0 0 0 0 0 0] | no change |
-|   93 | ^0MaGGoT         |     15 | [0 0 0 2 0 0 0 0 0 1] | no change |
-|   94 | loXe             |     14 | [0 0 1 0 1 0 0 0 0 0] | no change |
-|   95 | ikuminusz        |     14 | [1 0 0 0 0 0 1 0 0 0] | no change |
-|   96 | JoKeR            |     14 | [0 0 0 0 0 2 1 0 0 0] | no change |
-|   97 | Legend Dwizor.   |     14 | [0 0 1 0 1 0 0 0 0 0] | no change |
-|   98 | mynameisknC      |     14 | [0 1 0 0 0 1 0 0 0 0] | no change |
-|   99 | pachee           |     14 | [0 0 0 1 0 0 0 2 0 1] | no change |
-|  100 | Nexoo            |     14 | [1 0 0 0 0 0 1 0 0 0] | no change |
+|   93 | NanoCatMusic     |     15 | [0 0 0 0 1 1 0 1 0 1] | no change |
+|   94 | Legend Dwizor.   |     14 | [0 0 1 0 1 0 0 0 0 0] | no change |
+|   95 | mynameisknC      |     14 | [0 1 0 0 0 1 0 0 0 0] | no change |
+|   96 | Nexoo            |     14 | [1 0 0 0 0 0 1 0 0 0] | no change |
+|   97 | JoKeR            |     14 | [0 0 0 0 0 2 1 0 0 0] | no change |
+|   98 | ikuminusz        |     14 | [1 0 0 0 0 0 1 0 0 0] | no change |
+|   99 | loXe             |     14 | [0 0 1 0 1 0 0 0 0 0] | no change |
+|  100 | pachee           |     14 | [0 0 0 1 0 0 0 2 0 1] | no change |
 |  101 | SonicFox         |     13 | [0 0 0 0 0 2 0 1 0 0] | no change |
 |  102 | krilnik          |     13 | [0 0 1 0 0 1 0 0 0 0] | no change |
 |  103 | r A u l          |     12 | [0 1 0 0 0 0 0 1 0 0] | no change |
 |  104 | ^ImmortalJumpers.dRiO |     11 | [0 1 0 0 0 0 0 0 1 0] | no change |
 |  105 | den emma         |     11 | [0 0 0 1 0 0 1 0 0 0] | no change |
 |  106 | COR27 steelseries Koxy |     11 | [0 0 0 1 0 0 1 0 0 0] | no change |
-|  107 | fishy            |     10 | [0 0 0 0 1 0 1 0 0 0] | no change |
+|  107 | Mousinged x spurii |     10 | [0 0 0 1 0 0 0 1 0 0] | no change |
 |  108 | tupe=            |     10 | [0 0 0 0 1 0 1 0 0 0] | no change |
-|  109 | aids             |     10 | [0 0 0 1 0 0 0 1 0 0] | no change |
-|  110 | Mousinged x spurii |     10 | [0 0 0 1 0 0 0 1 0 0] | no change |
-|  111 | rewx             |      9 | [0 0 0 0 0 1 1 0 0 0] | no change |
-|  112 | poka             |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  113 | Kawabunga        |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  114 | o l i m a n t    |      9 | [0 0 1 0 0 0 0 0 0 1] | no change |
-|  115 | OuLa             |      9 | [0 0 0 0 0 1 1 0 0 0] | no change |
-|  116 | SENSEiBacaRdii1337 |      9 | [0 0 0 0 0 0 0 3 0 0] | no change |
-|  117 | thomas@g&39;o&39;zmozdony |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  118 | UnnamedPlayer    |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  119 | War Eagle        |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  120 | n1kjs            |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  121 | DwiZor:          |      9 | [0 0 0 0 0 0 1 1 1 0] | no change |
-|  122 | Csuliii&39;      |      9 | [0 0 0 0 0 0 0 2 1 1] | no change |
-|  123 | tadaimav2        |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  124 | Kun              |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  125 | Poe              |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
-|  126 | affagahasd...    |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  127 | PIDBULKUTYAK BALUSKA |      8 | [0 0 0 0 1 0 0 0 1 0] | no change |
+|  109 | fishy            |     10 | [0 0 0 0 1 0 1 0 0 0] | no change |
+|  110 | aids             |     10 | [0 0 0 1 0 0 0 1 0 0] | no change |
+|  111 | o l i m a n t    |      9 | [0 0 1 0 0 0 0 0 0 1] | no change |
+|  112 | Csuliii&39;      |      9 | [0 0 0 0 0 0 0 2 1 1] | no change |
+|  113 | poka             |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  114 | SENSEiBacaRdii1337 |      9 | [0 0 0 0 0 0 0 3 0 0] | no change |
+|  115 | tadaimav2        |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  116 | UnnamedPlayer    |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  117 | OuLa             |      9 | [0 0 0 0 0 1 1 0 0 0] | no change |
+|  118 | thomas@g&39;o&39;zmozdony |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  119 | n1kjs            |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  120 | DwiZor:          |      9 | [0 0 0 0 0 0 1 1 1 0] | no change |
+|  121 | Kawabunga        |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  122 | rewx             |      9 | [0 0 0 0 0 1 1 0 0 0] | no change |
+|  123 | War Eagle        |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  124 | low              |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  125 | affagahasd...    |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  126 | TheCrazyWolf     |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  127 |  Endless         |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
 |  128 | adAm =           |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
 |  129 | unkno soldja     |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  130 | linox            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  131 | low              |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  132 | trx              |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  133 |  Endless         |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  134 | TheCrazyWolf     |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  135 | affagahasd       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  136 | szocska          |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  130 | trx              |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  131 | Kun              |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  132 | PIDBULKUTYAK BALUSKA |      8 | [0 0 0 0 1 0 0 0 1 0] | no change |
+|  133 | linox            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  134 | Poe              |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
+|  135 | szocska          |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  136 | pumpedgabo2.dmg  |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
 |  137 | EmoPoNy          |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  138 | L1DER            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  139 | loq              |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  140 | UnReal.SmokerZ/Stona |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
-|  141 | pumpedgabo2.dmg  |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  142 | u n k            |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
-|  143 | Al1eN            |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
-|  144 | Brqker           |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  145 | grgy fanboy      |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  146 | ^0s P i k e      |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  138 | grgy fanboy      |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  139 | Al1eN            |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
+|  140 | Brqker           |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  141 | u n k            |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
+|  142 | loq              |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  143 | UnReal.SmokerZ/Stona |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  144 | ^0s P i k e      |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  145 | affagahasd       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  146 | L1DER            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
 |  147 | OBEY             |      6 | [0 0 0 0 0 0 0 2 0 0] | no change |
-|  148 | Verbatim         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  149 | VonDutch         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  150 | foliasok  dpx    |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  151 | dani             |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  152 | Unknown Soldier  |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  153 | Sapien           |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  154 | coco             |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  155 | UdSSR ZaNdY      |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  156 | SPRIKEH          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  157 | szivar           |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
-|  158 | IkuMinuS         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  159 | Creampie         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  160 | DoGzZ CRO Tempesto |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  161 | Kepongo          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  162 | UnReal.JumperZ/Cheri |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  163 | StrongholdMiki   |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  164 | VRSESTiFÃƒÆ’Ã†â€™Ãƒâ€ |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  165 | p1ng1p4ng.&39;   |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  166 | LamY             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  167 | . p A r k :      |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  168 | eXil             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  169 | Domper           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  170 | ben jager        |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  171 | ghzbsc           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  172 | CAN              |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  173 | MajomFighter     |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  174 | Oisteri          |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  175 | JHFan554         |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  176 | HertogJoop       |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  177 | adsp             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  148 | Kepongo          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  149 | foliasok  dpx    |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  150 | DoGzZ CRO Tempesto |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  151 | VonDutch         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  152 | IkuMinuS         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  153 | szivar           |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
+|  154 | Creampie         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  155 | SPRIKEH          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  156 | Sapien           |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  157 | coco             |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  158 | dani             |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  159 | Unknown Soldier  |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  160 | UdSSR ZaNdY      |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  161 | Verbatim         |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  162 | Domper           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  163 | CAN              |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  164 | LamY             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  165 | Oisteri          |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  166 | . p A r k :      |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  167 | p1ng1p4ng.&39;   |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  168 | ghzbsc           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  169 | HertogJoop       |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  170 | eXil             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  171 | MajomFighter     |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  172 | VRSESTiFÃƒÆ’Ã†â€™Ãƒâ€ |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  173 | ben jager        |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  174 | StrongholdMiki   |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  175 | UnReal.JumperZ/Cheri |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  176 | JHFan554         |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  177 | IYSownex         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
 |  178 | BANHAMMER Gaara  |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  179 | Get1x.           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  180 | sintax           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  181 | JHFan803         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  182 | IYSownex         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  183 | funki            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  184 | COR27 steelseries sfrzx |      4 | [0 0 0 0 0 0 0 0 2 0] | no change |
-|  185 | eAriS            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  179 | Colt.45          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  180 | Haxer            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  181 | LanMyIn The Bed  |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  182 | eAriS            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  183 | DoGzZ CRO DieHardzg |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  184 | hwk.             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  185 | 8sd8sdshift      |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
 |  186 | Dwizor.          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  187 | LanMyIn The Bed  |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  188 | Colt.45          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  189 | Haxer            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  190 | AranyparasztLeves |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  191 | hwk.             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  192 | Snooper          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  193 | DoGzZ CRO DieHardzg |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  194 | 8sd8sdshift      |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  195 | ^ImmortalJumpers.Greg |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  187 | JHFan803         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  188 | Get1x.           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  189 | funki            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  190 | ^ImmortalJumpers.Greg |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  191 | sintax           |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  192 | Padis            |      4 | [0 0 0 0 0 0 0 1 0 1] | no change |
+|  193 | AranyparasztLeves |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  194 | Snooper          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  195 | COR27 steelseries sfrzx |      4 | [0 0 0 0 0 0 0 0 2 0] | no change |
 |  196 | Mia. :           |      4 | [0 0 0 0 0 0 0 1 0 1] | no change |
-|  197 | Padis            |      4 | [0 0 0 0 0 0 0 1 0 1] | no change |
-|  198 | ^Andrej          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  199 | o1g              |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  200 | Doki             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  201 | azNber.          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  202 | =HSJ= Tusii&39;  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  203 | Szabi            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  204 | AlexNo sound     |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  205 | HYBRiDWORX Ax3l  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  206 | Faker:D&&1       |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  207 | NightfurY        |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  208 | Bosco            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  209 | team  GBK.       |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  210 | JumpersHeavenFan |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  211 | Jimmy            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  212 | Da               |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  213 | Dark             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  214 | busko            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  215 | FuckYou&&1       |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  216 | ZirKaJarek       |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  217 | HunYoPro         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  218 | ORAO eXtreme: 721 |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  219 | YUSUF            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  220 | Sly4561          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  221 | JumpersHeavenFan355 |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  222 | bob              |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  223 | squezzy.         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  224 | idiot2482nade:   |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  225 | grab             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  226 | Surprise         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  227 | M@lik            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  228 | Moerman          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  229 | VelOoM&39;       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  230 | nendecrew TOPinka. |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  231 | Musaka           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  232 | lazlo            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  233 | Kiper            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  234 | Wheelchair jumper |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  235 | pxchee           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  236 | adAm fRom CKM    |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  237 | soldi            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  238 | InfectoiN        |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  197 | adsp             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  198 | HYBRiDWORX Ax3l  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  199 | Szabi            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  200 | o1g              |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  201 | AlexNo sound     |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  202 | Faker:D&&1       |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  203 | Doki             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  204 | NightfurY        |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  205 | team  GBK.       |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  206 | Bosco            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  207 | ^Andrej          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  208 | azNber.          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  209 | =HSJ= Tusii&39;  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  210 | Sly4561          |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  211 | JumpersHeavenFan355 |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  212 | YUSUF            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  213 | Jimmy            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  214 | FuckYou&&1       |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  215 | HunYoPro         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  216 | Da               |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  217 | ORAO eXtreme: 721 |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  218 | Dark             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  219 | bob              |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  220 | busko            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  221 | ZirKaJarek       |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  222 | JumpersHeavenFan |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  223 | idiot2482nade:   |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  224 | squezzy.         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  225 | Moerman          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  226 | M@lik            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  227 | Surprise         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  228 | InfectoiN        |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  229 | soldi            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  230 | xpict            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  231 | pxchee           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  232 | Wheelchair jumper |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  233 | nendecrew TOPinka. |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  234 | adAm fRom CKM    |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  235 | grab             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  236 | Kiper            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  237 | Musaka           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  238 | VelOoM&39;       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
 |  239 | Reflexxx:D       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  240 | xpict            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  240 | lazlo            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
 |  241 | Victima          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
 
 
@@ -1599,8 +1597,8 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   27 | MilkaaTHEgOd     |    104 | [0 2 0 7 4 2 0 0 1 1] | no change |
 |   28 | Duck             |    103 | [2 1 3 3 1 1 3 0 3 0] | no change |
 |   29 | UnaRkW           |     96 | [7 2 0 0 1 0 0 0 1 0] | no change |
-|   30 | Kadel            |     88 | [1 2 2 1 2 2 1 1 3 2] | no change |
-|   31 | KappaSquad febo  |     88 | [1 1 1 3 2 2 1 3 2 1] | no change |
+|   30 | KappaSquad febo  |     88 | [1 1 1 3 2 2 1 3 2 1] | no change |
+|   31 | Kadel            |     88 | [1 2 2 1 2 2 1 1 3 2] | no change |
 |   32 | AranyparasztDeres |     87 | [1 1 2 3 0 0 2 5 3 2] | no change |
 |   33 | foliasok  kev    |     85 | [0 0 1 4 1 5 2 2 2 0] | no change |
 |   34 | TOTONESKOCIM:Dwinz |     78 | [0 1 3 0 3 2 3 1 1 0] | no change |
@@ -1608,8 +1606,8 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   36 | blaadje/bl444jde/bjd/blade |     69 | [2 2 1 1 2 0 0 1 0 1] | no change |
 |   37 | affagahasd...    |     68 | [0 2 1 1 1 4 1 0 2 1] | no change |
 |   38 | Nergy.=          |     68 | [0 1 0 1 3 1 1 4 4 5] | no change |
-|   39 | unkoW            |     67 | [0 0 2 1 3 1 2 1 4 2] | no change |
-|   40 | UnReal.JumperZ/picajzl |     67 | [2 0 2 3 1 0 1 0 0 0] | no change |
+|   39 | UnReal.JumperZ/picajzl |     67 | [2 0 2 3 1 0 1 0 0 0] | no change |
+|   40 | unkoW            |     67 | [0 0 2 1 3 1 2 1 4 2] | no change |
 |   41 | HiddeN           |     65 | [0 5 0 2 1 0 0 0 0 0] | no change |
 |   42 | brian.           |     65 | [1 1 3 1 2 0 0 0 1 1] | no change |
 |   43 | pitterer         |     64 | [0 0 2 3 1 0 1 4 2 1] | no change |
@@ -1617,17 +1615,17 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   45 | AmBB...          |     61 | [0 0 0 4 0 1 4 0 5 2] | no change |
 |   46 | Mikro            |     60 | [1 2 1 0 0 2 2 2 0 0] | no change |
 |   47 | IzNoGoD          |     59 | [3 0 0 2 1 0 1 1 0 2] | no change |
-|   48 | ^0MaGGoT         |     58 | [0 0 2 2 0 3 1 1 2 2] | no change |
-|   49 | squezzy.         |     58 | [0 0 1 1 1 0 6 3 1 2] | no change |
+|   48 | squezzy.         |     58 | [0 0 1 1 1 0 6 3 1 2] | no change |
+|   49 | ^0MaGGoT         |     58 | [0 0 2 2 0 3 1 1 2 2] | no change |
 |   50 | wulf             |     58 | [0 3 0 0 2 3 0 1 0 1] | no change |
 |   51 | Mystery          |     55 | [0 2 3 0 1 1 0 0 0 2] | no change |
 |   52 | deletemyexistence |     50 | [1 0 1 0 1 2 0 2 3 4] | no change |
 |   53 | Vampire          |     48 | [0 0 0 2 2 0 3 1 2 3] | no change |
 |   54 | 0x041E           |     44 | [2 0 2 0 0 0 2 0 0 0] | no change |
-|   55 | bluzz            |     40 | [0 1 0 1 1 2 0 2 1 0] | no change |
+|   55 | TEAM TANVALD VOUSACdeSade |     40 | [0 0 2 1 0 0 2 1 2 2] | no change |
 |   56 | ShepZ            |     40 | [4 0 0 0 0 0 0 0 0 0] | no change |
-|   57 | ikuminusz        |     40 | [2 1 0 0 1 0 1 0 0 1] | no change |
-|   58 | TEAM TANVALD VOUSACdeSade |     40 | [0 0 2 1 0 0 2 1 2 2] | no change |
+|   57 | bluzz            |     40 | [0 1 0 1 1 2 0 2 1 0] | no change |
+|   58 | ikuminusz        |     40 | [2 1 0 0 1 0 1 0 0 1] | no change |
 |   59 | Kun              |     38 | [0 0 1 1 1 2 1 0 1 1] | no change |
 |   60 | pnk snc &39;08   |     38 | [0 0 0 0 2 4 1 0 1 0] | no change |
 |   61 | Pauli            |     37 | [1 0 1 1 2 0 0 0 0 0] | no change |
@@ -1636,9 +1634,9 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   64 | oup^^            |     30 | [0 0 1 1 0 1 1 2 0 0] | no change |
 |   65 | Jump4Lifedcoy.   |     30 | [3 0 0 0 0 0 0 0 0 0] | no change |
 |   66 | Mousinged x spurii |     29 | [0 2 0 0 0 1 1 0 1 0] | no change |
-|   67 | JoKeR            |     27 | [0 0 0 2 0 1 1 0 2 0] | no change |
-|   68 | Csuliii&39;      |     27 | [0 0 0 0 2 0 2 1 0 4] | no change |
-|   69 | poka             |     27 | [0 0 2 1 0 0 0 1 0 1] | no change |
+|   67 | Csuliii&39;      |     27 | [0 0 0 0 2 0 2 1 0 4] | no change |
+|   68 | poka             |     27 | [0 0 2 1 0 0 0 1 0 1] | no change |
+|   69 | JoKeR            |     27 | [0 0 0 2 0 1 1 0 2 0] | no change |
 |   70 | UnReal.JumperZ/Tona |     26 | [0 1 0 0 2 1 0 0 0 0] | no change |
 |   71 | NOSKILLSRY       |     26 | [0 0 0 0 0 0 1 4 4 2] | no change |
 |   72 | probably kubi    |     24 | [1 0 1 0 1 0 0 0 0 0] | no change |
@@ -1647,145 +1645,145 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   75 | SENSEiBacaRdii1337 |     21 | [0 0 0 0 1 0 3 1 0 0] | no change |
 |   76 | funki            |     20 | [0 0 1 1 0 0 1 0 0 1] | no change |
 |   77 | OUTLAWLayla      |     19 | [0 0 0 1 1 0 1 0 0 2] | no change |
-|   78 | JHFan554         |     18 | [0 0 0 0 3 0 0 0 0 0] | no change |
-|   79 | UnnamedPlayer    |     18 | [0 1 0 0 1 0 0 0 1 1] | no change |
-|   80 | War Eagle        |     17 | [0 0 0 1 0 2 0 0 0 0] | no change |
-|   81 | prdele & Jahodas |     17 | [0 0 0 0 0 2 0 1 2 0] | no change |
-|   82 | daskorun         |     17 | [1 0 0 1 0 0 0 0 0 0] | no change |
-|   83 | adsp             |     17 | [0 1 0 1 0 0 0 0 0 1] | no change |
+|   78 | UnnamedPlayer    |     18 | [0 1 0 0 1 0 0 0 1 1] | no change |
+|   79 | JHFan554         |     18 | [0 0 0 0 3 0 0 0 0 0] | no change |
+|   80 | adsp             |     17 | [0 1 0 1 0 0 0 0 0 1] | no change |
+|   81 | daskorun         |     17 | [1 0 0 1 0 0 0 0 0 0] | no change |
+|   82 | War Eagle        |     17 | [0 0 0 1 0 2 0 0 0 0] | no change |
+|   83 | prdele & Jahodas |     17 | [0 0 0 0 0 2 0 1 2 0] | no change |
 |   84 | n1kjs            |     16 | [0 0 1 0 1 0 0 0 1 0] | no change |
 |   85 | trx              |     16 | [0 0 1 0 1 0 0 0 1 0] | no change |
 |   86 | 20Reflexxx:D     |     15 | [0 0 0 0 0 0 1 2 2 1] | no change |
 |   87 | IYS ownex        |     15 | [0 1 0 0 1 0 0 0 0 0] | no change |
-|   88 | Nexoo            |     14 | [1 0 0 0 0 0 0 1 0 1] | no change |
-|   89 | krilnik          |     14 | [0 0 1 0 1 0 0 0 0 0] | no change |
-|   90 | foliasok  dpx    |     13 | [0 0 0 1 1 0 0 0 0 0] | no change |
-|   91 | Kisfiu           |     13 | [0 0 0 0 0 1 1 1 0 1] | no change |
-|   92 | loq              |     13 | [0 0 0 0 0 1 0 2 1 0] | no change |
+|   88 | krilnik          |     14 | [0 0 1 0 1 0 0 0 0 0] | no change |
+|   89 | Nexoo            |     14 | [1 0 0 0 0 0 0 1 0 1] | no change |
+|   90 | Kisfiu           |     13 | [0 0 0 0 0 1 1 1 0 1] | no change |
+|   91 | loq              |     13 | [0 0 0 0 0 1 0 2 1 0] | no change |
+|   92 | foliasok  dpx    |     13 | [0 0 0 1 1 0 0 0 0 0] | no change |
 |   93 | Trickshot        |     13 | [0 1 0 0 0 0 1 0 0 0] | no change |
-|   94 | a7x.             |     13 | [0 0 1 0 0 0 0 1 1 0] | no change |
-|   95 | Wheelchair jumper |     13 | [0 0 0 1 1 0 0 0 0 0] | no change |
-|   96 | sintax           |     13 | [0 0 0 1 1 0 0 0 0 0] | no change |
+|   94 | Wheelchair jumper |     13 | [0 0 0 1 1 0 0 0 0 0] | no change |
+|   95 | sintax           |     13 | [0 0 0 1 1 0 0 0 0 0] | no change |
+|   96 | unkno soldja     |     13 | [0 0 1 0 0 1 0 0 0 0] | no change |
 |   97 | drawax           |     13 | [0 0 0 1 0 1 0 0 0 1] | no change |
-|   98 | unkno soldja     |     13 | [0 0 1 0 0 1 0 0 0 0] | no change |
-|   99 | COR27 steelseries sfrzx |     13 | [0 0 0 0 0 1 2 0 0 0] | no change |
-|  100 | Zawwar.          |     12 | [0 0 0 0 1 0 1 0 1 0] | no change |
-|  101 | Mr.PfFfFfFf // oli |     12 | [0 0 0 0 1 0 0 1 1 1] | no change |
-|  102 | MiLKAAFAKK       |     12 | [0 1 0 0 0 0 0 1 0 0] | no change |
+|   98 | COR27 steelseries sfrzx |     13 | [0 0 0 0 0 1 2 0 0 0] | no change |
+|   99 | a7x.             |     13 | [0 0 1 0 0 0 0 1 1 0] | no change |
+|  100 | MiLKAAFAKK       |     12 | [0 1 0 0 0 0 0 1 0 0] | no change |
+|  101 | Zawwar.          |     12 | [0 0 0 0 1 0 1 0 1 0] | no change |
+|  102 | Mr.PfFfFfFf // oli |     12 | [0 0 0 0 1 0 0 1 1 1] | no change |
 |  103 | Panda            |     11 | [0 0 0 0 1 1 0 0 0 0] | no change |
-|  104 | szocska          |     10 | [0 0 0 0 0 0 1 1 1 1] | no change |
+|  104 | PIDBULKUTYAK BALUSKA |     10 | [0 0 0 1 0 0 0 1 0 0] | no change |
 |  105 | Musaka           |     10 | [0 0 0 0 1 0 1 0 0 0] | no change |
-|  106 | PIDBULKUTYAK BALUSKA |     10 | [0 0 0 1 0 0 0 1 0 0] | no change |
-|  107 | R5               |     10 | [0 0 0 1 0 0 0 0 1 1] | no change |
-|  108 | nendecrew TOPinka. |      9 | [0 0 0 0 0 0 1 1 0 2] | no change |
-|  109 | db               |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  110 | IkuMinuS         |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  111 | Ownchi           |      9 | [0 0 0 0 1 0 0 1 0 0] | no change |
-|  112 | TheCrazyWolf     |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  113 | NightfurY        |      9 | [0 0 0 0 1 0 0 0 1 1] | no change |
-|  114 | VelOoM&39;       |      9 | [0 0 0 0 1 0 0 1 0 0] | no change |
-|  115 | tadaimav2        |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  116 | affagahasd       |      9 | [0 0 0 0 0 0 1 1 0 2] | no change |
-|  117 | szivar           |      8 | [0 0 0 0 1 0 0 0 1 0] | no change |
-|  118 | Unnamed          |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  119 | un88x            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  120 | Cego.            |      8 | [0 0 0 0 0 0 0 2 1 0] | no change |
-|  121 | Bosco            |      8 | [0 0 0 0 0 1 0 0 1 1] | no change |
-|  122 | MusTa            |      8 | [0 0 0 1 0 0 0 0 0 1] | no change |
-|  123 | wawd x dezzii    |      8 | [0 0 0 0 1 0 0 0 1 0] | no change |
-|  124 | UnReal.SmokerZ/Stona |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
-|  125 | azNber.          |      7 | [0 0 0 0 0 0 0 1 2 0] | no change |
-|  126 | idiot2482nade:   |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
-|  127 | Sapien           |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  128 | NoVasaur$        |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  129 | HertogJoop       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  130 | o l i m a n t    |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  131 | &39;Gemini       |      7 | [0 0 0 0 0 0 0 2 0 1] | no change |
-|  132 | u n k            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  133 | powerstims       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  106 | R5               |     10 | [0 0 0 1 0 0 0 0 1 1] | no change |
+|  107 | szocska          |     10 | [0 0 0 0 0 0 1 1 1 1] | no change |
+|  108 | NightfurY        |      9 | [0 0 0 0 1 0 0 0 1 1] | no change |
+|  109 | VelOoM&39;       |      9 | [0 0 0 0 1 0 0 1 0 0] | no change |
+|  110 | db               |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  111 | affagahasd       |      9 | [0 0 0 0 0 0 1 1 0 2] | no change |
+|  112 | tadaimav2        |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  113 | Ownchi           |      9 | [0 0 0 0 1 0 0 1 0 0] | no change |
+|  114 | TheCrazyWolf     |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  115 | IkuMinuS         |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  116 | nendecrew TOPinka. |      9 | [0 0 0 0 0 0 1 1 0 2] | no change |
+|  117 | MusTa            |      8 | [0 0 0 1 0 0 0 0 0 1] | no change |
+|  118 | wawd x dezzii    |      8 | [0 0 0 0 1 0 0 0 1 0] | no change |
+|  119 | Bosco            |      8 | [0 0 0 0 0 1 0 0 1 1] | no change |
+|  120 | Unnamed          |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  121 | Cego.            |      8 | [0 0 0 0 0 0 0 2 1 0] | no change |
+|  122 | szivar           |      8 | [0 0 0 0 1 0 0 0 1 0] | no change |
+|  123 | un88x            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  124 | jump4lifedcoy.   |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  125 | coco             |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  126 | UnReal.SmokerZ/Stona |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
+|  127 | o l i m a n t    |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  128 | azNber.          |      7 | [0 0 0 0 0 0 0 1 2 0] | no change |
+|  129 | &39;Gemini       |      7 | [0 0 0 0 0 0 0 2 0 1] | no change |
+|  130 | u n k            |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  131 | powerstims       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  132 | HertogJoop       |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  133 | Sapien           |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
 |  134 | aids             |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  135 | coco             |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  136 | jump4lifedcoy.   |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  137 | den emma         |      6 | [0 0 0 0 0 0 0 0 3 0] | no change |
-|  138 | Weston           |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  139 | Colt.45          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  140 | modesty          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  141 | Arak             |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
-|  142 | Faker:D&&1       |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
-|  143 | BANHAMMER Gaara  |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  144 | leo.             |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
-|  145 | Sorry bro, I&39;m pro : |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
-|  146 | Barret           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  147 | Ragnar           |      5 | [0 0 0 0 0 0 0 1 1 0] | no change |
-|  148 | ZirKaJarek       |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  149 | Exw GTP Pc       |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  135 | idiot2482nade:   |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  136 | NoVasaur$        |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  137 | Arak             |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
+|  138 | BANHAMMER Gaara  |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  139 | Sorry bro, I&39;m pro : |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
+|  140 | leo.             |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
+|  141 | Weston           |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  142 | modesty          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  143 | den emma         |      6 | [0 0 0 0 0 0 0 0 3 0] | no change |
+|  144 | Faker:D&&1       |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
+|  145 | Colt.45          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  146 | ^4               |      5 | [0 0 0 0 0 0 1 0 0 1] | no change |
+|  147 | HunYoPro         |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  148 | WEPLAYWITHSOULNADEMAN |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  149 | zericu           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
 |  150 | IYSownex         |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  151 | CAN              |      5 | [0 0 0 0 0 0 1 0 0 1] | no change |
-|  152 | Padis            |      5 | [0 0 0 0 0 0 1 0 0 1] | no change |
-|  153 | Get1x.           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  154 | ^4               |      5 | [0 0 0 0 0 0 1 0 0 1] | no change |
-|  155 | WEPLAYWITHSOULNADEMAN |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  156 | zericu           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  157 | Promisis         |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  158 | Duje.            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  159 | HunYoPro         |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  160 | Fixer            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  161 | grab             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  162 | bob              |      4 | [0 0 0 0 0 0 0 1 0 1] | no change |
-|  163 | Legalized///Dekkesz |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  164 | SutaSanyi        |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  165 | h3h3             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  151 | ZirKaJarek       |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  152 | CAN              |      5 | [0 0 0 0 0 0 1 0 0 1] | no change |
+|  153 | Fixer            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  154 | Exw GTP Pc       |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  155 | Get1x.           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  156 | Padis            |      5 | [0 0 0 0 0 0 1 0 0 1] | no change |
+|  157 | Barret           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  158 | Promisis         |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  159 | Duje.            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  160 | Ragnar           |      5 | [0 0 0 0 0 0 0 1 1 0] | no change |
+|  161 | OuLa             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  162 | neverlucky       |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  163 | SutaSanyi        |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  164 | bob              |      4 | [0 0 0 0 0 0 0 1 0 1] | no change |
+|  165 | Legalized///Dekkesz |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
 |  166 | team  GBK.       |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  167 | neverlucky       |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  168 | mouSe            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  169 | ^ImmortalJumpers.Greg |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  170 | OuLa             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  171 | Lukasz           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  172 | KecskeSajt       |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  173 | Poe              |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  174 | ApLo             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  175 | Solar Beam       |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  176 | StrongholdMiki   |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  177 | CRIMINAL         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  178 | skill            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  179 | xyxyx            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  180 | noname           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  181 | ^ImmortalJumpers.Rene |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  182 | DafQ             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  183 | Furious          |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
-|  184 | Hornet           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  185 | Xerox:           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  186 | JHFan721         |      3 | [0 0 0 0 0 0 0 0 0 3] | no change |
-|  187 | Eszterrr         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  188 | ItsNotGood       |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  189 |                  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  167 | mouSe            |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  168 | ^ImmortalJumpers.Greg |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  169 | grab             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  170 | h3h3             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  171 | CRIMINAL         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  172 | xyxyx            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  173 | ^ImmortalJumpers.Rene |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  174 | KecskeSajt       |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  175 | Furious          |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
+|  176 | skill            |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  177 | Lukasz           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  178 | ApLo             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  179 | Xerox:           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  180 | Eszterrr         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  181 | StrongholdMiki   |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  182 | JHFan721         |      3 | [0 0 0 0 0 0 0 0 0 3] | no change |
+|  183 | Hornet           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  184 | Solar Beam       |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  185 | noname           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  186 | DafQ             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  187 | Poe              |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  188 | xyz              |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  189 | Jump4LifeMrkica  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
 |  190 | spag the runnozor |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  191 | Creampie         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  192 | Jump4LifeMrkica  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  193 | xyz              |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  194 | nOiSe            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  195 | Blade / Blade    |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  191 | o1g              |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  192 | ItsNotGood       |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  193 | Blade / Blade    |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  194 | mynameisknC      |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  195 | M1kKe            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
 |  196 | rewx             |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  197 | M1kKe            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  198 | mynameisknC      |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  199 | o1g              |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  200 | ORAO eXtreme: 721 |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  201 | Nikon            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  202 | DoGzZ CRO Tempesto |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  203 | Bloodhunter      |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  204 | UnReal.JumperZ/Mala |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  205 | ErEzYoOn         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  206 | HYBRiDWORX Ax3l  |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  207 | .v.              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  208 | ^2Abeloka        |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  209 | luis.            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  210 | AranyparasztLeves |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  211 | name             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  212 | r A u l          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  213 | Kevin.           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  214 | Surtric          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  215 | Victima          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  216 | Anon1mus         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  197 | nOiSe            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  198 | Creampie         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  199 |                  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  200 | ErEzYoOn         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  201 | Bloodhunter      |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  202 | Victima          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  203 | ^2Abeloka        |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  204 | DoGzZ CRO Tempesto |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  205 | HYBRiDWORX Ax3l  |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  206 | Surtric          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  207 | r A u l          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  208 | Nikon            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  209 | Kevin.           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  210 | luis.            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  211 | ORAO eXtreme: 721 |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  212 | name             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  213 | Anon1mus         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  214 | UnReal.JumperZ/Mala |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  215 | .v.              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  216 | AranyparasztLeves |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
 
 
 ## FPS Category: 333
@@ -1814,8 +1812,8 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   21 |   BlackmaN       |    248 | [2 4 5 6 7 3 7 5 4 2] | no change |
 |   22 | Duck             |    248 | [0 4 7 6 8 4 6 3 4 5] | no change |
 |   23 | UnaRkW           |    160 | [11 1 2 0 1 1 1 2 2 0] | no change |
-|   24 | Phylo            |    159 | [0 1 5 5 6 2 3 3 3 2] | no change |
-|   25 | team  GBK.       |    159 | [0 0 3 4 6 3 7 5 2 9] | no change |
+|   24 | team  GBK.       |    159 | [0 0 3 4 6 3 7 5 2 9] | no change |
+|   25 | Phylo            |    159 | [0 1 5 5 6 2 3 3 3 2] | no change |
 |   26 | ShepZ            |    137 | [9 2 2 1 1 0 0 0 0 0] | no change |
 |   27 | ^ImmortalJumpers.Muki |    132 | [0 2 2 2 1 4 5 7 5 7] | no change |
 |   28 | UnReal.JumperZ/Gr3y |    126 | [1 2 1 2 2 6 2 6 3 2] | no change |
@@ -1828,13 +1826,13 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   35 | EpMate           |     91 | [0 3 1 2 2 1 4 2 0 3] | no change |
 |   36 | Jump4Lifedcoy.   |     86 | [2 2 2 1 0 2 1 3 1 0] | no change |
 |   37 | szkrecsuan       |     70 | [0 1 0 0 1 5 3 3 3 3] | no change |
-|   38 | ntech            |     59 | [1 0 3 2 1 0 0 0 1 3] | no change |
-|   39 | TheCrazyWolf     |     59 | [0 3 1 2 1 0 1 0 0 0] | no change |
+|   38 | TheCrazyWolf     |     59 | [0 3 1 2 1 0 1 0 0 0] | no change |
+|   39 | ntech            |     59 | [1 0 3 2 1 0 0 0 1 3] | no change |
 |   40 | &39;,&39; QrwAx &39;, |     57 | [0 0 1 1 2 2 2 1 4 1] | no change |
 |   41 | ^0MaGGoT         |     55 | [1 0 2 1 0 3 1 1 0 0] | no change |
 |   42 | szivar           |     53 | [0 0 1 1 3 2 0 2 2 0] | no change |
-|   43 | tadaimav2        |     53 | [0 1 3 1 1 1 0 0 1 0] | no change |
-|   44 | , B a $ O o O :  |     53 | [0 1 0 1 2 3 1 1 1 1] | no change |
+|   43 | , B a $ O o O :  |     53 | [0 1 0 1 2 3 1 1 1 1] | no change |
+|   44 | tadaimav2        |     53 | [0 1 3 1 1 1 0 0 1 0] | no change |
 |   45 | wawd x dezzii    |     52 | [0 0 2 1 0 1 2 1 5 3] | no change |
 |   46 | UnReal.JumperZ/Trela |     50 | [0 3 2 0 0 0 0 2 0 1] | no change |
 |   47 | daskorun         |     49 | [1 0 1 3 0 2 0 0 0 0] | no change |
@@ -1853,157 +1851,157 @@ This system is by no mean perfect, I'm open to proposal for improvements.
 |   60 | pachee           |     33 | [1 0 0 2 0 1 0 1 0 1] | no change |
 |   61 | Vas^kluks        |     32 | [0 0 1 0 1 2 0 2 1 0] | no change |
 |   62 | SutaSanyi        |     31 | [0 1 0 1 0 1 0 2 1 2] | no change |
-|   63 | Trickshot        |     28 | [0 1 2 0 0 0 0 1 0 0] | no change |
-|   64 | IzNoGoD          |     28 | [1 0 1 1 0 0 0 0 1 1] | no change |
+|   63 | IzNoGoD          |     28 | [1 0 1 1 0 0 0 0 1 1] | no change |
+|   64 | Trickshot        |     28 | [0 1 2 0 0 0 0 1 0 0] | no change |
 |   65 | Doxi             |     27 | [0 0 1 2 0 1 0 0 0 0] | no change |
-|   66 | pitterer         |     25 | [0 0 0 2 1 0 0 1 1 0] | no change |
-|   67 | 20Reflexxx:D     |     25 | [0 0 0 0 2 0 1 2 0 3] | no change |
-|   68 | ErEzYoOn         |     24 | [0 0 0 1 0 0 0 3 3 2] | no change |
-|   69 | JoKeR            |     24 | [0 0 1 0 0 1 1 1 2 0] | no change |
-|   70 | probably kubi    |     24 | [1 0 0 2 0 0 0 0 0 0] | no change |
+|   66 | 20Reflexxx:D     |     25 | [0 0 0 0 2 0 1 2 0 3] | no change |
+|   67 | pitterer         |     25 | [0 0 0 2 1 0 0 1 1 0] | no change |
+|   68 | probably kubi    |     24 | [1 0 0 2 0 0 0 0 0 0] | no change |
+|   69 | ErEzYoOn         |     24 | [0 0 0 1 0 0 0 3 3 2] | no change |
+|   70 | JoKeR            |     24 | [0 0 1 0 0 1 1 1 2 0] | no change |
 |   71 | kLeiN            |     22 | [0 0 0 0 2 0 0 3 0 1] | no change |
 |   72 | Da               |     22 | [0 0 0 0 0 2 2 0 2 0] | no change |
 |   73 | oup^^            |     21 | [0 0 0 1 0 1 1 1 1 0] | no change |
-|   74 | n1kjs            |     19 | [0 0 1 1 0 0 1 0 0 0] | no change |
-|   75 | squezzy.         |     19 | [0 0 1 0 0 1 1 0 1 0] | no change |
-|   76 | ikuminusz        |     18 | [1 0 0 0 0 1 0 0 1 1] | no change |
-|   77 | &39;ShepZ        |     18 | [1 0 1 0 0 0 0 0 0 0] | no change |
-|   78 | Mystery          |     18 | [0 1 0 0 1 0 0 1 0 0] | no change |
+|   74 | squezzy.         |     19 | [0 0 1 0 0 1 1 0 1 0] | no change |
+|   75 | n1kjs            |     19 | [0 0 1 1 0 0 1 0 0 0] | no change |
+|   76 | &39;ShepZ        |     18 | [1 0 1 0 0 0 0 0 0 0] | no change |
+|   77 | Mystery          |     18 | [0 1 0 0 1 0 0 1 0 0] | no change |
+|   78 | ikuminusz        |     18 | [1 0 0 0 0 1 0 0 1 1] | no change |
 |   79 | Westy            |     17 | [0 0 0 1 0 1 1 0 0 1] | no change |
 |   80 | Pat^FPS          |     17 | [0 0 0 1 0 0 1 1 0 3] | no change |
 |   81 | lazlo            |     16 | [0 0 0 0 0 2 1 0 1 0] | no change |
 |   82 | Dom1natoRRR      |     14 | [0 0 0 0 1 0 2 0 0 0] | no change |
 |   83 | Nexoo            |     14 | [0 1 0 0 0 1 0 0 0 0] | no change |
-|   84 |    GAMEBOY?      |     14 | [0 0 1 0 1 0 0 0 0 0] | no change |
-|   85 | SENSEiBacaRdii1337 |     14 | [1 0 0 0 0 0 0 0 2 0] | no change |
-|   86 | ApLo             |     13 | [0 0 0 0 0 0 2 1 1 0] | no change |
-|   87 | JHFan700         |     13 | [0 0 0 1 1 0 0 0 0 0] | no change |
-|   88 | leo.             |     13 | [0 0 0 0 0 0 2 1 0 2] | no change |
+|   84 | SENSEiBacaRdii1337 |     14 | [1 0 0 0 0 0 0 0 2 0] | no change |
+|   85 |    GAMEBOY?      |     14 | [0 0 1 0 1 0 0 0 0 0] | no change |
+|   86 | leo.             |     13 | [0 0 0 0 0 0 2 1 0 2] | no change |
+|   87 | BaaaNaaaNaaa :   |     13 | [0 0 0 1 1 0 0 0 0 0] | no change |
+|   88 | Jump4LifeBaSeM   |     13 | [0 0 0 0 0 0 3 0 0 1] | no change |
 |   89 | poka             |     13 | [0 0 0 0 1 1 0 0 0 2] | no change |
-|   90 | BlueJay          |     13 | [0 0 0 0 0 2 0 1 0 0] | no change |
-|   91 | Jump4LifeBaSeM   |     13 | [0 0 0 0 0 0 3 0 0 1] | no change |
-|   92 | BaaaNaaaNaaa :   |     13 | [0 0 0 1 1 0 0 0 0 0] | no change |
+|   90 | ApLo             |     13 | [0 0 0 0 0 0 2 1 1 0] | no change |
+|   91 | BlueJay          |     13 | [0 0 0 0 0 2 0 1 0 0] | no change |
+|   92 | JHFan700         |     13 | [0 0 0 1 1 0 0 0 0 0] | no change |
 |   93 | Kryptah          |     13 | [0 1 0 0 0 0 1 0 0 0] | no change |
-|   94 | Seez             |     12 | [0 0 0 0 1 1 0 0 0 1] | no change |
-|   95 | CobyBryan        |     12 | [0 0 0 1 0 0 0 1 1 0] | no change |
-|   96 | Elliot Alderson  |     12 | [0 0 0 1 0 1 0 0 0 0] | no change |
+|   94 | Elliot Alderson  |     12 | [0 0 0 1 0 1 0 0 0 0] | no change |
+|   95 | Seez             |     12 | [0 0 0 0 1 1 0 0 0 1] | no change |
+|   96 | CobyBryan        |     12 | [0 0 0 1 0 0 0 1 1 0] | no change |
 |   97 | unkno soldja     |     11 | [0 0 0 0 0 2 0 0 0 1] | no change |
-|   98 | yes              |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
-|   99 | V1P3RRR          |     10 | [0 0 1 0 0 0 0 0 1 0] | no change |
-|  100 | VaginaThor       |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  101 | CornFlakeS       |      9 | [0 0 1 0 0 0 0 0 0 1] | no change |
+|   98 | V1P3RRR          |     10 | [0 0 1 0 0 0 0 0 1 0] | no change |
+|   99 | yes              |     10 | [1 0 0 0 0 0 0 0 0 0] | no change |
+|  100 | Unnamed          |      9 | [0 0 0 0 0 0 1 1 1 0] | no change |
+|  101 | nendecrew Baket. |      9 | [0 0 0 1 0 0 0 0 1 0] | no change |
 |  102 | un1ty eZ1O..     |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  103 | Unnamed          |      9 | [0 0 0 0 0 0 1 1 1 0] | no change |
-|  104 | IceBlitZ         |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
-|  105 | nendecrew Baket. |      9 | [0 0 0 1 0 0 0 0 1 0] | no change |
-|  106 | aids             |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  103 | CornFlakeS       |      9 | [0 0 1 0 0 0 0 0 0 1] | no change |
+|  104 | VaginaThor       |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  105 | IceBlitZ         |      9 | [0 1 0 0 0 0 0 0 0 0] | no change |
+|  106 | kjhax            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
 |  107 | ocsedbuzi        |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
 |  108 | COR27 steelseries sfrzx |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
 |  109 | GONNA LOVE THAT TIMMYYYING |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  110 | drawax           |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
+|  110 | aids             |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
 |  111 | Fox              |      8 | [0 0 0 0 0 0 1 0 1 2] | no change |
-|  112 | kjhax            |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  113 | Black Sheep      |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
-|  114 | Xerox:           |      8 | [0 0 0 0 0 0 0 1 2 1] | no change |
+|  112 | Black Sheep      |      8 | [0 0 1 0 0 0 0 0 0 0] | no change |
+|  113 | Xerox:           |      8 | [0 0 0 0 0 0 0 1 2 1] | no change |
+|  114 | drawax           |      8 | [0 0 0 0 0 1 0 1 0 0] | no change |
 |  115 | EaglE.StaR&39;ZROb? |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  116 | deadboy          |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
-|  117 | StrongholdMiki   |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
-|  118 | Stehi the nade abuser |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  119 | ratemap 0        |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  120 | Zawwar.          |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  121 | Victima          |      7 | [0 0 0 0 1 0 0 0 0 1] | no change |
-|  122 | Pares928         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
-|  123 | loq              |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  116 | StrongholdMiki   |      7 | [0 0 0 0 0 1 0 0 1 0] | no change |
+|  117 | Zawwar.          |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  118 | Victima          |      7 | [0 0 0 0 1 0 0 0 0 1] | no change |
+|  119 | deadboy          |      7 | [0 0 0 0 0 0 1 1 0 0] | no change |
+|  120 | Pares928         |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  121 | Stehi the nade abuser |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  122 | ratemap 0        |      7 | [0 0 0 1 0 0 0 0 0 0] | no change |
+|  123 | fuller           |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
 |  124 | Rob              |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
-|  125 | UnReal.JumperZ/Cheri |      6 | [0 0 0 0 0 0 0 1 1 1] | no change |
-|  126 | sintax           |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  127 | ne ne            |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
-|  128 | Feyra            |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  129 | Poe              |      6 | [0 0 0 0 0 0 0 0 2 2] | no change |
-|  130 | JumpersHeavenFan724 |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  131 | WONDERFUL artis  |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  132 | KappaSquad febo  |      6 | [0 0 0 0 0 0 0 2 0 0] | no change |
-|  133 | playhard blast3R. |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  134 | nOiSe            |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  135 | UnnamedPlayer    |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
-|  136 | Vori             |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  125 | ReD              |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  126 | MiniCsiki        |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  127 | playhard blast3R. |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  128 | ne ne            |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
+|  129 | sintax           |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  130 | Smiles.Peace     |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
+|  131 | Feyra            |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  132 | nOiSe            |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  133 | UnReal.JumperZ/Cheri |      6 | [0 0 0 0 0 0 0 1 1 1] | no change |
+|  134 | Doctor.          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  135 | Mamlasz          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  136 | KappaSquad febo  |      6 | [0 0 0 0 0 0 0 2 0 0] | no change |
 |  137 | TEAM TANVALD VOUSACdeSade |      6 | [0 0 0 0 0 0 1 0 1 0] | no change |
-|  138 | skruzi           |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  139 | Mamlasz          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  140 | fuller           |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  141 | MiniCsiki        |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  142 | ReD              |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  143 | Doctor.          |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
-|  144 | Smiles.Peace     |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
+|  138 | loq              |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  139 | UnnamedPlayer    |      6 | [0 0 0 0 0 1 0 0 0 1] | no change |
+|  140 | Poe              |      6 | [0 0 0 0 0 0 0 0 2 2] | no change |
+|  141 | Vori             |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  142 | JumpersHeavenFan724 |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  143 | skruzi           |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
+|  144 | WONDERFUL artis  |      6 | [0 0 0 0 1 0 0 0 0 0] | no change |
 |  145 | JizZo            |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
 |  146 | COR27 steelseries DwX? |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  147 | high             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  148 | KLTxEy           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  147 | ShepZ&39;&39;    |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  148 | $NOX$ SiLentKiLLeR |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
 |  149 | Xav1             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  150 | ShepZ&39;&39;    |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  151 | AmBB...          |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  152 | $NOX$ SiLentKiLLeR |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  153 | Martin           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
-|  154 | Chivkee          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  150 | AmBB...          |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  151 | Martin           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  152 | KLTxEy           |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  153 | high             |      5 | [0 0 0 0 0 1 0 0 0 0] | no change |
+|  154 | Morcoska         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
 |  155 | Wheelchair jumper |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  156 | eXil             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  157 | JumpersHeavenFan107 |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  158 | War Eagle        |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  159 | Sly4561          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  160 |                  |      4 | [0 0 0 0 0 0 0 1 0 1] | no change |
-|  161 | Morcoska         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  162 | Surprise         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
-|  163 | Verbatim         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  164 | joinTka          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  165 | LanMyIn The Bed  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  166 | ORAO AngeLceK    |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  167 |                  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  168 | Twetty           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  169 | Zattiz           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  170 | neoFire&39;Mike  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  171 | TEAMMATE  GAMEBOY? |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  172 | LEGACY borzi     |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  173 | PeacE            |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
-|  174 | who is this guy? |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  175 | ^4               |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  176 | BetepetFish      |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
-|  177 | coco             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  178 | Barret           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  179 | Kildal           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  180 | Hornet           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
-|  181 | bob              |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  182 | pumpedgabo2.dmg  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  183 | Kisfiu           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  184 | Pauli            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  185 | Banana           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  186 | Szabi            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  187 | MLeEnBoY         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  156 | Chivkee          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  157 | Sly4561          |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  158 | Surprise         |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  159 | eXil             |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  160 | War Eagle        |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  161 |                  |      4 | [0 0 0 0 0 0 0 1 0 1] | no change |
+|  162 | JumpersHeavenFan107 |      4 | [0 0 0 0 0 0 1 0 0 0] | no change |
+|  163 | TEAMMATE  GAMEBOY? |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  164 | Twetty           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  165 | who is this guy? |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  166 | Zattiz           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  167 | neoFire&39;Mike  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  168 | Verbatim         |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  169 | Kildal           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  170 | ORAO AngeLceK    |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  171 | PeacE            |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
+|  172 | Hornet           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  173 | joinTka          |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  174 | ^4               |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  175 |                  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  176 | LEGACY borzi     |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  177 | BetepetFish      |      3 | [0 0 0 0 0 0 0 0 1 1] | no change |
+|  178 | coco             |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  179 | LanMyIn The Bed  |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  180 | Barret           |      3 | [0 0 0 0 0 0 0 1 0 0] | no change |
+|  181 | Shade            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  182 | Kisfiu           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  183 | Banana           |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  184 | Szabi            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  185 | MLeEnBoY         |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  186 | Pauli            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  187 | pumpedgabo2.dmg  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
 |  188 | HYBRiDWORX Ax3l  |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  189 | Shade            |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
-|  190 | Jump4LifePall    |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  189 | bob              |      2 | [0 0 0 0 0 0 0 0 1 0] | no change |
+|  190 | Deviant          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
 |  191 | hAmi             |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  192 | Kayaba Akihiko   |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  193 | Menstra.         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  194 | Laung.&&1        |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  195 | L1DER            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  196 | low              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  197 | JHFan688         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  198 | Deviant          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  192 | Not FroGz        |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  193 | Kayaba Akihiko   |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  194 | Zanko125         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  195 | GRIMREAPER       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  196 | Menstra.         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  197 | StrafedGaming  Fibo |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  198 | EcstaticEllectro |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
 |  199 | tupe=            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  200 | Zanko125         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  201 | o1g              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  202 | Not FroGz        |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  203 | prdele & Jahodas |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  204 | GRIMREAPER       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  205 | pipicki          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  206 | ^AlexisMonroe    |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  207 | Bronkiitti       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  208 | StrafedGaming  Fibo |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  209 | r A u l          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  210 | bluzz            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  211 | Pilek            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  212 | SnoopY . schlupyy |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  213 | EcstaticEllectro |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  214 | NaljaMees        |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
-|  215 | Get1x.           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  200 | low              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  201 | pipicki          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  202 | r A u l          |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  203 | JHFan688         |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  204 | Get1x.           |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  205 | L1DER            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  206 | prdele & Jahodas |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  207 | SnoopY . schlupyy |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  208 | o1g              |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  209 | Bronkiitti       |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  210 | Pilek            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  211 | bluzz            |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  212 | Jump4LifePall    |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  213 | ^AlexisMonroe    |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  214 | Laung.&&1        |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
+|  215 | NaljaMees        |      1 | [0 0 0 0 0 0 0 0 0 1] | no change |
 
